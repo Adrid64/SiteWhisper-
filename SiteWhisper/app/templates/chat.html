@@ -1,0 +1,205 @@
+{% extends "base.html" %}
+
+{% block title %}{{ t(request, 'page_titles.chat') }}{% endblock %}
+
+{% block main_class %}{% endblock %}
+
+{% block content %}
+<div class="chat-shell">
+    <aside class="chat-sidebar">
+        <div class="chat-sidebar-header">
+            <div>
+                <a class="chat-app-name" href="/">
+                    <img src="/static/img/logo-claro.svg" alt="" width="26" height="26">{{ t(request, 'site.name') }}</a>
+                {% if request.session.get("user_email") %}
+                <div class="chat-app-subtitle">{{ t(request, 'chat.sidebar_logged_title') }}</div>
+                {% else %}
+                <div class="chat-app-subtitle">{{ t(request, 'chat.sidebar_guest_title') }}</div>
+                {% endif %}
+            </div>
+            <div class="chat-sidebar-header-actions">
+                {% if request.session.get("user_email") %}
+                <a class="chat-new-btn small" href="/historial">{{ t(request,
+                    'chat.view_chats') }}</a>
+                {% endif %}
+                <button type="button" class="sidebar-close-btn"
+                    data-sidebar="close" title="{{ t(request, 'chat.close_menu') }}">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        {% if request.session.get("user_email") %}
+        <div class="chat-sidebar-list">
+            {% if view.sessions %}
+            {% for item in view.sessions %}
+            <div class="chat-item-wrap">
+                <a class="chat-item {% if item.url == url %}active{% endif %}" href="/chat?url={{ item.url | urlencode }}">
+                    <div class="chat-item-title">{{ item.title }}</div>
+                    <div class="chat-item-meta">
+                        {{ item.created_at[:10] }} · {{ item.url[:38] }}{% if item.url|length > 38 %}...{% endif %}
+                    </div>
+                </a>
+                <form method="POST" action="/chats/{{ item.id }}/delete" class="chat-item-delete"
+                    data-confirm="{{ t(request, 'mis_chats.confirm_body') }}&#10;«{{ item.title }}»">
+                    <input type="hidden" name="next" value="chat">
+                    <input type="hidden" name="current_url" value="{{ url }}">
+                    <button type="submit" class="chat-item-delete-btn" title="{{ t(request, 'mis_chats.delete') }}"
+                        aria-label="{{ t(request, 'mis_chats.delete') }}: {{ item.title }}">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.5" stroke-linecap="round" aria-hidden="true">
+                            <line x1="18" y1="6" x2="6" y2="18"></line>
+                            <line x1="6" y1="6" x2="18" y2="18"></line>
+                        </svg>
+                    </button>
+                </form>
+            </div>
+            {% endfor %}
+            {% else %}
+            <div class="chat-empty">{{ t(request, 'chat.no_chats') }}</div>
+            {% endif %}
+            <a class="chat-item chat-item-add {% if new_chat %}active{% endif %}" href="/chat">{{ t(request, 'chat.add_chat') }}</a>
+        </div>
+        {% else %}
+        <a class="chat-item chat-item-add {% if new_chat %}active{% endif %}" href="/chat">{{ t(request, 'chat.new_chat') }}</a>
+        {# El registro conserva el chat, y desde él también se puede iniciar sesión #}
+        {% if url %}
+        <a class="chat-save-btn" href="/signup?migrate_url={{ url | urlencode }}">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z" />
+                <polyline points="17 21 17 13 7 13 7 21" />
+                <polyline points="7 3 7 8 15 8" />
+            </svg>
+            {{ t(request, 'chat.save_chat') }}
+        </a>
+        {% endif %}
+        {% endif %}
+    </aside>
+    <div class="chat-sidebar-backdrop" data-sidebar="close"></div>
+
+    <section class="chat-main">
+        <header class="chat-header{% if request.session.get('user_email') %} chat-header-with-menu{% endif %}">
+            <div class="chat-header-top-row">
+                <button type="button" class="sidebar-toggle-btn" title="{{ t(request, 'chat.open_menu') }}"
+                    data-sidebar="open">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="3" y1="9" x2="21" y2="9"></line>
+                        <line x1="3" y1="15" x2="21" y2="15"></line>
+                    </svg>
+                </button>
+                {% if new_chat %}
+                <h1 class="chat-new-title">{{ t(request, 'chat.new_chat') }}</h1>
+                {% elif request.session.get("user_email") %}
+                <select id="model-select" class="model-select" name="model_id_override" form="chat-form"
+                    aria-label="{{ t(request, 'chat.model_label') }}">
+                    {% for model in view.available_models %}
+                    <option value="{{ model }}" {% if model == view.current_model %}selected{% endif %}>{{ model }}</option>
+                    {% endfor %}
+                </select>
+                {% else %}
+                <div class="chat-header-anon-title">
+                    {{ view.current_model }}</div>
+                {% endif %}
+                {% if not new_chat and view.can_resync %}
+                <div class="chat-header-actions">
+                    <form method="POST" action="/historial/resync" class="resync-form" data-busy="resync">
+                        <input type="hidden" name="url" value="{{ url }}">
+                        <input type="hidden" name="next" value="chat">
+                        <button type="submit" class="chat-header-btn" title="{{ t(request, 'mis_chats.resync_hint') }}"
+                            data-label-default="{{ t(request, 'mis_chats.resync') }}"
+                            data-label-loading="{{ t(request, 'mis_chats.resyncing') }}">{{ t(request,
+                            'mis_chats.resync') }}</button>
+                    </form>
+                </div>
+                {% endif %}
+            </div>
+
+            {% if new_chat %}
+            {% set description = 'chat.new_chat_description' if request.session.get("user_email") else 'chat.new_chat_description_guest' %}
+            <div class="chat-subtitle chat-new-description">{{ t(request, description) }}</div>
+            {% else %}
+            <div class="chat-subtitle">{{ view.subject if view.subject else
+                t(request, 'chat.select_url') }}</div>
+            {% endif %}
+        </header>
+
+        {% if not new_chat %}
+        <h1 class="visually-hidden">{{ view.subject if view.subject else t(request, 'chat.select_url') }}</h1>
+        {% endif %}
+
+        {% if notice %}
+        <div class="alert alert-{{ notice.type }} chat-notice mb-0" role="status">{{ notice.text }}</div>
+        {% endif %}
+
+        {% if new_chat %}
+        <div class="chat-new">
+            <div class="ingesta-card chat-new-card">
+                {% with origin="chat" %}{% include "partials/ingesta_forms.html" %}{% endwith %}
+            </div>
+        </div>
+        {% else %}
+        <div id="chat-messages" class="chat-messages">
+            {% if view.messages %}
+            {% for item in view.messages %}
+            <div class="chat-message-group" id="msg-{{ item.id }}">
+                <div class="chat-message user">
+                    <div class="chat-bubble">{{ item.question }}</div>
+                    <div class="chat-message-actions">
+                        <button type="button" class="delete-msg-btn" data-message-id="{{ item.id }}"
+                            title="{{ t(request, 'mis_chats.delete') }}">
+                            {{ t(request, 'mis_chats.delete') }}
+                        </button>
+                    </div>
+                </div>
+                <div class="chat-message bot">
+                    <div class="chat-bubble">{{ item.answer | link_citations(item.sources) }}</div>
+                    {% if item.llm_model %}
+                    <div class="chat-message-generated">
+                        {{ t(request, 'chat.generated_by') }} {{ item.llm_model }}</div>
+                    {% endif %}
+                </div>
+            </div>
+            {% endfor %}
+            {% endif %}
+        </div>
+        <div id="chat-announcer" class="visually-hidden" role="status"></div>
+
+        {% if not request.session.get("user_email") %}
+        <div class="chat-guest-notice" role="note">
+            <span>{{ t(request, 'chat.guest_notice') }}</span>
+            <div class="chat-guest-notice-actions">
+                <a href="/login?migrate_url={{ url | urlencode }}" class="anon-cta-btn anon-cta-login">{{ t(request, 'nav.login') }}</a>
+                <a href="/signup?migrate_url={{ url | urlencode }}" class="anon-cta-btn anon-cta-signup">{{ t(request, 'nav.signup') }}</a>
+            </div>
+        </div>
+        {% endif %}
+
+        <form class="chat-input" id="chat-form"
+            data-error-message="{{ t(request, 'chat.stream_error') }}"
+            data-generating="{{ t(request, 'chat.generating') }}"
+            data-generated-by="{{ t(request, 'chat.generated_by') }}"
+            data-current-model="{{ view.current_model }}"
+            data-delete-label="{{ t(request, 'mis_chats.delete') }}"
+            data-delete-confirm="{{ t(request, 'chat.delete_confirm') }}"
+            data-delete-error="{{ t(request, 'chat.delete_error') }}"
+            data-delete-network-error="{{ t(request, 'chat.delete_network_error') }}">
+            <input type="hidden" name="url" value="{{ url }}">
+            <input type="text" name="question" placeholder="{{ t(request, 'chat.question_placeholder') }}" required
+                aria-label="{{ t(request, 'chat.question_placeholder') }}" class="chat-input-field">
+            <button type="submit" class="chat-send" data-label-default="{{ t(request, 'chat.send_button') }}"
+                data-label-responding="{{ t(request, 'chat.responding') }}">{{ t(request, 'chat.send_button')
+                }}</button>
+        </form>
+        {% endif %}
+    </section>
+</div>
+
+<script src="/static/js/chat.js?v=16"></script>
+<script src="/static/js/forms.js?v=1"></script>
+{% endblock %}

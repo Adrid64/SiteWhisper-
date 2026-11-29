@@ -1,0 +1,10 @@
+-r requirements.txt
+pytest==9.1.1
+pytest-cov==7.1.0
+httpx==0.28.1
+pytrec-eval-terrier==0.5.10
+scipy==1.17.1
+matplotlib==3.11.2
+playwright==1.63.0
+ruff==0.17.0
+axe-playwright-python==0.1.8

@@ -1,0 +1,54 @@
+name: Tests
+
+on:
+  push:
+    paths:
+      - "SiteWhisper/**"
+      - ".github/workflows/tests.yml"
+  pull_request:
+    paths:
+      - "SiteWhisper/**"
+      - ".github/workflows/tests.yml"
+  workflow_dispatch:
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: SiteWhisper
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: |
+            SiteWhisper/requirements.txt
+            SiteWhisper/requirements-dev.txt
+            SiteWhisper/constraints.txt
+
+      - name: Instalar dependencias
+        run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -r requirements-dev.txt -c constraints.txt
+
+      - name: Instalar Chromium para los tests de integración
+        run: playwright install --with-deps chromium
+
+      - name: Ejecutar los tests
+        run: python -m pytest --cov --cov-report=term --cov-report=html
+
+      - name: Resumen de cobertura
+        if: always()
+        run: python -m coverage report --format=markdown >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Guardar el informe de cobertura
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: coverage-html
+          path: SiteWhisper/coverage_html

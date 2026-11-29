@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+
+{% block title %}{{ t(request, 'page_titles.signup') }}{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center mt-5">
+    <div class="col-md-7 col-lg-5">
+        <div class="card shadow-sm border-0">
+            <div class="card-body p-4 p-md-5">
+                <h1 class="h3 card-title text-center mb-3">{{ t(request, 'auth.signup_title') }}</h1>
+                <p class="text-center text-muted mb-4">{{ t(request, 'auth.signup_description') }}</p>
+
+                <form action="/signup" method="post" class="d-grid gap-3">
+                    {% if migrate_url %}
+                    <input type="hidden" name="migrate_url" value="{{ migrate_url }}">
+                    {% endif %}
+                    <input type="text" name="name" placeholder="{{ t(request, 'auth.name_placeholder') }}" required
+                        minlength="{{ form_limits.name_min }}" aria-label="{{ t(request, 'auth.name_placeholder') }}"
+                        autocomplete="given-name" class="form-control form-control-lg">
+                    <input type="email" name="email" placeholder="{{ t(request, 'auth.email_placeholder') }}" required
+                        aria-label="{{ t(request, 'auth.email_placeholder') }}" autocomplete="email"
+                        class="form-control form-control-lg">
+                    <input type="password" name="password"
+                        placeholder="{{ t(request, 'auth.password_short_placeholder') }}" required
+                        minlength="{{ form_limits.password_min }}"
+                        aria-label="{{ t(request, 'auth.password_short_placeholder') }}" autocomplete="new-password"
+                        class="form-control form-control-lg">
+                    <button type="submit" class="btn btn-primary btn-lg">{{ t(request, 'auth.signup_button') }}</button>
+                </form>
+
+                {% if error %}
+                <div class="alert alert-danger mt-3 mb-0" role="alert">
+                    {{ error }}
+                </div>
+                {% endif %}
+
+                <p class="text-center mt-4 mb-0">
+                    {{ t(request, 'auth.signup_have_account') }} <a
+                        href="/login{% if migrate_url %}?migrate_url={{ migrate_url | urlencode }}{% endif %}">{{
+                        t(request, 'auth.signup_login') }}</a>
+                </p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

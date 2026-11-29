@@ -1,0 +1,15 @@
+# Secretos y datos locales
+.env
+*.db
+*.db-wal
+*.db-shm
+app/static/uploads/
+app/uploads/
+
+# Ficheros que la aplicación no necesita para ejecutarse
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+coverage_html/
+docs/

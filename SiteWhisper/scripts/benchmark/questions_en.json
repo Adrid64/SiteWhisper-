@@ -1,0 +1,98 @@
+[
+ {
+  "id": "en-ss-01",
+  "source": "solar_system",
+  "type": "exacta",
+  "question": "How long ago did the Solar System form?",
+  "evidence": ["the solar system formed at least 4.568billion years ago"],
+  "answer": "At least 4.568 billion years ago."
+ },
+ {
+  "id": "en-ss-02",
+  "source": "solar_system",
+  "type": "exacta",
+  "question": "What percentage of the Solar System's mass is in the Sun?",
+  "evidence": ["the sun accounts for 99.86% of the solar system's total mass", "contains 99.86% of the system's known mass"],
+  "answer": "About 99.86%."
+ },
+ {
+  "id": "en-ss-03",
+  "source": "solar_system",
+  "type": "conceptual",
+  "question": "Where does the Sun's influence end?",
+  "evidence": ["the solar wind is halted by the interstellar medium, resulting in the heliopause"],
+  "answer": "At the heliopause, around 70–90 AU from the Sun, where the interstellar medium stops the solar wind."
+ },
+ {
+  "id": "en-ss-04",
+  "source": "solar_system",
+  "type": "conceptual",
+  "question": "Which planets are rocky?",
+  "evidence": ["closest to the sun in order of increasing distance are the terrestrial planets – mercury, venus, earth and mars"],
+  "answer": "The terrestrial planets: Mercury, Venus, Earth and Mars."
+ },
+ {
+  "id": "en-ss-05",
+  "source": "solar_system",
+  "type": "conceptual",
+  "question": "Who first came up with a sun-centred model that could make predictions?",
+  "evidence": ["nicolaus copernicus was the first person known to have developed a mathematically predictive heliocentric system"],
+  "answer": "Nicolaus Copernicus."
+ },
+ {
+  "id": "en-ss-06",
+  "source": "solar_system",
+  "type": "exacta",
+  "question": "In what year was Pluto reclassified as a dwarf planet?",
+  "evidence": ["in 2006, hence the reclassification of pluto as a dwarf planet"],
+  "answer": "In 2006."
+ },
+ {
+  "id": "en-ue-01",
+  "source": "european_union",
+  "type": "exacta",
+  "question": "What is the motto of the European Union?",
+  "evidence": ["was adopted as the motto of the union in 2000"],
+  "answer": "\"United in Diversity\", adopted in 2000."
+ },
+ {
+  "id": "en-ue-02",
+  "source": "european_union",
+  "type": "conceptual",
+  "question": "Which international award for peace has the Union received?",
+  "evidence": ["in 2012, the eu was awarded the nobel peace prize"],
+  "answer": "The Nobel Peace Prize, in 2012."
+ },
+ {
+  "id": "en-ue-03",
+  "source": "european_union",
+  "type": "conceptual",
+  "question": "Which body is in charge of watching the external frontiers?",
+  "evidence": ["the european border and coast guard agency (frontex) is an agency of the eu"],
+  "answer": "The European Border and Coast Guard Agency (Frontex)."
+ },
+ {
+  "id": "en-ue-04",
+  "source": "european_union",
+  "type": "exacta",
+  "question": "When did the United Kingdom leave the EU?",
+  "evidence": ["the uk left the european union on 31 january 2020"],
+  "answer": "On 31 January 2020."
+ },
+ {
+  "id": "en-ue-05",
+  "source": "european_union",
+  "type": "exacta",
+  "question": "How many official languages does the EU have?",
+  "evidence": ["the eu has 24 official languages"],
+  "answer": "24."
+ },
+ {
+  "id": "en-ue-06",
+  "source": "european_union",
+  "type": "conceptual",
+  "question": "How did the Union decide to pay for the economic recovery after COVID-19?",
+  "evidence": ["agreed for the first time to create common debt to finance the european recovery program called next generation eu"],
+  "answer": "By creating common debt for the first time to finance the recovery programme Next Generation EU."
+ }
+]

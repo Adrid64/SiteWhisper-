@@ -1,0 +1,350 @@
+{
+  "en-ss-01": {
+    "answer": "The Solar System formed at least 4.568 billion years ago [1]. It is also stated that it formed about 4.6 billion years ago [1].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "How long ago did the Solar System form?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "La respuesta está sustentada por el pasaje que menciona 4.568 mil millones de años y también 4.6 mil millones de años."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "No se añaden datos inventados; la información coincide con la fuente."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 4,
+          "comments": "Responde a la pregunta, aunque incluye una cifra adicional (≈4.6 mil millones) que no es necesaria pero no omite información esencial."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye el hecho clave del tiempo de formación del Sistema Solar (≈4.568 mil millones de años)."
+        }
+      ]
+    }
+  },
+  "en-ss-02": {
+    "answer": "The Sun accounts for 99.86% of the Solar System's total known mass [1].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "What percentage of the Solar System's mass is in the Sun?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "El valor 99.86% está respaldado por el pasaje recuperado que indica esa proporción."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "La respuesta refleja fielmente la información del origen sin añadir datos inventados."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Responde directamente a la pregunta proporcionando el porcentaje solicitado."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye el dato clave del porcentaje de masa del Sol respecto al Sistema Solar."
+        }
+      ]
+    }
+  },
+  "en-ss-03": {
+    "answer": "The Sun's influence extends to various boundaries. Its gravitational influence, defined by its Hill sphere, is believed to encompass the Oort cloud and reach up to 230,000 AU from the Sun [5]. This Hill sphere boundary, along with the heliosphere's boundary at the edge of the Oort cloud, represents where the Solar System meets the galactic environment [2][5].\n\nThe heliosphere, which is the Sun's stellar-wind bubble, has its boundary at the termination shock [2]. This boundary is approximately 80-100 AU from the Sun upwind of the interstellar medium and about 200 AU downwind [2]. The heliopause is considered the point where the interstellar medium begins [13]. Although large objects beyond the heliopause remain gravitationally bound to the Sun, the interstellar medium influences the distribution of micro-scale objects [13].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "Where does the Sun's influence end?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 4,
+          "comments": "El texto se basa en pasajes que describen la esfera de Hill (hasta 230.000 UA) y la heliosfera (shock de terminación ~80‑100 UA), por lo que está bien fundamentado, aunque incluye información no requerida."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 4,
+          "comments": "No se observan alucinaciones; la información proviene de las fuentes, pero se mezclan conceptos (esfera de Hill vs heliopausa) que pueden confundir la respuesta."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 2,
+          "comments": "No menciona directamente la heliopausa a ~70‑90 UA como respuesta principal, y aporta datos adicionales que no son esenciales para la pregunta."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 2,
+          "comments": "Falta el hecho clave de la referencia (heliopausa alrededor de 70‑90 UA); se dan otros datos pero no el nugget central."
+        }
+      ]
+    }
+  },
+  "en-ss-04": {
+    "answer": "The rocky planets in our Solar System are Mercury, Venus, Earth, and Mars [1]. These are also known as the terrestrial or inner planets [1]. They have dense, rocky compositions with few or no moons and no ring systems [1]. Their composition is largely refractory minerals like silicates for their crusts and mantles, and metals such as iron and nickel for their cores [1].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "Which planets are rocky?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "La respuesta está respaldada por los pasajes recuperados que describen a Mercurio, Venus, Tierra y Marte como planetas rocosos."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "No hay información inventada; todo lo mencionado coincide con la fuente."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Incluye todos los planetas rocosos solicitados y brinda información adicional pertinente."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Los hechos clave (los cuatro planetas y su composición rocosa) están correctos."
+        }
+      ]
+    }
+  },
+  "en-ss-05": {
+    "answer": "Nicolaus Copernicus was the first individual known to have developed a mathematically predictive heliocentric system [1].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "Who first came up with a sun-centred model that could make predictions?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "La respuesta está respaldada por el pasaje recuperado que indica que Copérnico fue el primero en desarrollar un sistema heliocéntrico predictivo."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "No hay información inventada; la respuesta refleja fielmente lo que dice la fuente."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Responde directamente a la pregunta proporcionando el nombre del individuo solicitado, sin omitir información relevante."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye el hecho clave de que Copérnico es la primera persona conocida en crear un modelo heliocéntrico con capacidad predictiva."
+        }
+      ]
+    }
+  },
+  "en-ss-06": {
+    "answer": "Pluto was reclassified as a dwarf planet in 2006 [1].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "In what year was Pluto reclassified as a dwarf planet?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "La respuesta está respaldada por el pasaje que menciona la redefinición en 2006."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "No hay información inventada; el dato es exacto."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Responde exactamente la pregunta al dar el año solicitado."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye el hecho clave de que la reclasificación ocurrió en 2006."
+        }
+      ]
+    }
+  },
+  "en-ue-01": {
+    "answer": "The motto of the European Union is \"United in Diversity\", which is \"In Varietate Concordia\" in Latin [1]. It was adopted in 2000 after being chosen from proposals submitted by school pupils [1].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "What is the motto of the European Union?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "La respuesta está respaldada por el pasaje que indica que el lema \"United in Diversity\" fue adoptado en 2000 y proviene de propuestas escolares."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "No hay información inventada; todos los datos coincidían con la fuente."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Incluye el lema, su traducción al latín y el año de adopción, cubriendo todo lo solicitado."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Los hechos clave (luego \"United in Diversity\", año 2000 y traducción latina) están presentes y son correctos."
+        }
+      ]
+    }
+  },
+  "en-ue-02": {
+    "answer": "The European Union received the Nobel Peace Prize in 2012 [1]. This award was given for its contributions to advancing peace, reconciliation, democracy, and human rights in Europe [1].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "Which international award for peace has the Union received?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "La respuesta está respaldada por los pasajes recuperados que indican que la UE recibió el Premio Nobel de la Paz en 2012."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "No se añaden datos inventados; la información coincide con la referencia y las fuentes."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Responde completamente al preguntar por el premio, indicando el nombre y el año."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye los hechos clave: \"Premio Nobel de la Paz\" y el año \"2012\"."
+        }
+      ]
+    }
+  },
+  "en-ue-03": {
+    "answer": "The European Border and Coast Guard Agency, known as Frontex, is the EU agency responsible for detecting and stopping illegal immigration, human trafficking, and terrorist infiltration at the external frontiers [2].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "Which body is in charge of watching the external frontiers?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "La respuesta está respaldada por los pasajes que describen a Frontex como la agencia que vigila las fronteras externas."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "No hay información inventada; la descripción coincide con lo indicado en las fuentes."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Responde directamente con el nombre del organismo requerido, cumpliendo la pregunta."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye el hecho clave de que Frontex es la agencia encargada de la vigilancia fronteriza."
+        }
+      ]
+    }
+  },
+  "en-ue-04": {
+    "answer": "The United Kingdom left the European Union on January 31, 2020 [1].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "When did the United Kingdom leave the EU?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "Respuesta está respaldada por el pasaje que indica la salida el 31 de enero de 2020."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "No hay información inventada; coincide con la referencia."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Responde exactamente a la pregunta sin omitir datos relevantes."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye el hecho clave del 31 de enero de 2020."
+        }
+      ]
+    }
+  },
+  "en-ue-05": {
+    "answer": "The EU has 24 official languages [1]. These languages are:\n- Bulgarian [1]\n- Croatian [1]\n- Czech [1]\n- Danish [1]\n- Dutch [1]\n- English [1]\n- Estonian [1]\n- Finnish [1]\n- French [1]\n- German [1]\n- Greek [1]\n- Hungarian [1]\n- Italian [1]\n- Irish [1]\n- Latvian [1]\n- Lithuanian [1]\n- Maltese [1]\n- Polish [1]\n- Portuguese [1]\n- Romanian [1]\n- Slovak [1]\n- Slovene [1]\n- Spanish [1]\n- Swedish [1]",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "How many official languages does the EU have?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "La respuesta está respaldada por el pasaje que indica que la UE tiene 24 lenguas oficiales."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "No hay información inventada; los datos coinciden con la fuente."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Responde la pregunta y añade la lista completa de las lenguas oficiales."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye correctamente el hecho clave del número 24 y todas las lenguas oficiales."
+        }
+      ]
+    }
+  },
+  "en-ue-06": {
+    "answer": "After the economic crisis caused by the COVID-19 pandemic, the leaders of the European Union decided to create common debt for the first time to finance the European Recovery Program, known as Next Generation EU (NGEU) [1]. This program is an economic recovery package from the European Commission designed to help member states recover from the pandemic, especially those most affected [1]. The instrument, also called the European Union Recovery Instrument, was agreed in principle on July 21, 2020, and adopted on December 14, 2020, with a value of €750 billion [1]. This amount was included as a COVID-19 recovery fund within the EU's budget [1].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "How did the Union decide to pay for the economic recovery after COVID-19?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "La respuesta está bien sustentada en los pasajes recuperados que mencionan la deuda común y el programa Next Generation EU."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "No hay información inventada; todo coincide con lo citado en las fuentes."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Responde completamente la pregunta al explicar que se creó deuda común y se financió el programa NGEU, añadiendo detalles relevantes."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye los hechos clave: deuda común, Next Generation EU, valor de €750 mil millones y fechas de acuerdo."
+        }
+      ]
+    }
+  }
+}

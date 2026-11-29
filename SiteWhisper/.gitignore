@@ -1,0 +1,14 @@
+.env
+__pycache__/
+*.pyc
+
+# Datos locales
+*.db
+*.db-wal
+*.db-shm
+app/static/uploads/
+
+.pytest_cache/
+coverage_html/
+.coverage
+app/uploads/

@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+
+{% block title %}{{ t(request, 'page_titles.home') }}{% endblock %}
+
+{% block content %}
+<section class="ingesta-page">
+    <div class="ingesta-hero">
+        <div class="ingesta-intro">
+            <h1>{{ t(request, 'index.hero_title') }}</h1>
+            <p>
+                {{ t(request, 'index.hero_description') }}
+            </p>
+            <div class="ingesta-steps">
+                <div>
+                    <span>01</span>
+                    <p>{{ t(request, 'index.step_1') }}</p>
+                </div>
+                <div>
+                    <span>02</span>
+                    <p>{{ t(request, 'index.step_2') }}</p>
+                </div>
+                <div>
+                    <span>03</span>
+                    <p>{{ t(request, 'index.step_3') }}</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="ingesta-card">
+            <div class="ingesta-card-header">
+                <div>
+                    <h2>{{ t(request, 'index.card_title') }}</h2>
+                    <p>{{ t(request, 'index.card_description') }}</p>
+                </div>
+            </div>
+
+            {% include "partials/ingesta_forms.html" %}
+
+            {% if error %}
+            <div class="alert alert-danger mb-0" role="alert">
+                <span>{{ error }}</span>
+            </div>
+            {% endif %}
+
+        </div>
+    </div>
+</section>
+
+<script src="/static/js/forms.js?v=1"></script>
+{% endblock %}

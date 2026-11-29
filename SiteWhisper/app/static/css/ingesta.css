@@ -1,0 +1,351 @@
+/*
+   Página: Ingesta
+*/
+.ingesta-page {
+    padding: 2rem 0 3rem;
+}
+
+.ingesta-hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    gap: 2rem;
+    padding: 2.5rem;
+    border-radius: 1.625rem;
+    background: radial-gradient(circle at top right, #fff4e6 0%, #f5f7ff 50%, var(--indigo-50) 100%);
+    box-shadow: 0 1.5rem 3.125rem rgba(var(--slate-900-rgb), 0.12);
+    position: relative;
+    overflow: hidden;
+}
+
+.ingesta-hero::after {
+    content: "";
+    position: absolute;
+    left: -7.5rem;
+    bottom: -8.75rem;
+    width: 17.5rem;
+    height: 17.5rem;
+    background: radial-gradient(circle, rgba(59, 130, 246, 0.2), rgba(59, 130, 246, 0));
+    pointer-events: none;
+}
+
+.ingesta-intro {
+    font-family: "Palatino Linotype", "Book Antiqua", "Georgia", serif;
+    color: var(--slate-900);
+}
+
+.ingesta-intro h1 {
+    font-size: clamp(2.2rem, 3.8vw, 3.2rem);
+    line-height: 1.1;
+    margin: 1rem 0 0.875rem;
+}
+
+.ingesta-intro p {
+    font-family: "Trebuchet MS", "Verdana", sans-serif;
+    font-size: 1rem;
+    color: var(--slate-600);
+    max-width: 32.5rem;
+}
+
+.ingesta-steps {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+    margin-top: 1.5rem;
+    font-family: "Trebuchet MS", "Verdana", sans-serif;
+}
+
+.ingesta-steps span {
+    display: inline-flex;
+    width: 2.25rem;
+    height: 2.25rem;
+    border-radius: 0.625rem;
+    align-items: center;
+    justify-content: center;
+    background: var(--slate-900);
+    color: #fff;
+    font-weight: 600;
+    margin-bottom: 0.625rem;
+}
+
+.ingesta-steps p {
+    margin: 0;
+    color: var(--slate-900);
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.ingesta-card {
+    background: #fff;
+    border-radius: 1.375rem;
+    padding: 1.75rem;
+    box-shadow: 0 1.125rem 2.5rem rgba(var(--slate-900-rgb), 0.1);
+    display: grid;
+    gap: 1.25rem;
+    font-family: "Trebuchet MS", "Verdana", sans-serif;
+    position: relative;
+    z-index: 1;
+}
+
+.ingesta-card-header h2 {
+    font-size: 1.4rem;
+    margin-bottom: 0.375rem;
+    color: var(--slate-900);
+}
+
+.ingesta-card-header p {
+    margin: 0;
+    color: var(--slate-500);
+}
+
+.ingesta-form {
+    display: grid;
+    gap: 0.625rem;
+}
+
+.ingesta-config-row {
+    display: flex;
+    justify-content: flex-start;
+}
+
+.ingesta-config-toggle {
+    border: 0.0625rem solid var(--slate-300);
+    background: var(--slate-50);
+    color: var(--slate-900);
+    padding: 0.625rem 0.875rem;
+    border-radius: 0.75rem;
+    font-size: 0.88rem;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ingesta-config-toggle:hover {
+    transform: translateY(-0.0625rem);
+    background: var(--slate-100);
+    box-shadow: 0 0.5rem 1rem rgba(var(--slate-900-rgb), 0.08);
+}
+
+.ingesta-config-panel {
+    border: 0.0625rem solid var(--slate-200);
+    border-radius: 1rem;
+    padding: 0.875rem;
+    background: linear-gradient(180deg, #fff 0%, var(--slate-50) 100%);
+    display: grid;
+    gap: 0.875rem;
+}
+
+.ingesta-config-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
+}
+
+.ingesta-config-item {
+    display: grid;
+    gap: 0.4375rem;
+}
+
+.ingesta-config-item label {
+    margin: 0;
+    font-size: 0.84rem;
+    color: var(--slate-600);
+    font-weight: 600;
+}
+
+.ingesta-config-item select {
+    border-radius: 0.75rem;
+    border: 0.0625rem solid var(--slate-300);
+    padding: 0.625rem 0.75rem;
+    font-size: 0.92rem;
+    background: #fff;
+    color: var(--slate-900);
+}
+
+.ingesta-config-item input[type="url"],
+.ingesta-config-item input[type="number"] {
+    border-radius: 0.75rem;
+    border: 0.0625rem solid var(--slate-300);
+    padding: 0.625rem 0.75rem;
+    font-size: 0.92rem;
+    background: #fff;
+    color: var(--slate-900);
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.ingesta-config-item input:disabled {
+    background: var(--slate-100);
+    color: var(--slate-400);
+}
+
+.ingesta-config-media {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.625rem;
+    width: fit-content;
+    padding: 0.5rem 0.625rem;
+    border-radius: 0.625rem;
+    cursor: pointer;
+    user-select: none;
+    color: var(--slate-700);
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.ingesta-config-media input[type="checkbox"] {
+    appearance: none;
+    width: 1.125rem;
+    height: 1.125rem;
+    border: 0.125rem solid var(--slate-400);
+    border-radius: 0.25rem;
+    background: #fff;
+    display: inline-grid;
+    place-content: center;
+    margin: 0;
+    transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.ingesta-config-media input[type="checkbox"]::after {
+    content: "";
+    width: 0.5rem;
+    height: 0.5rem;
+    transform: scale(0);
+    transition: transform 0.12s ease-in-out;
+    box-shadow: inset 1em 1em #fff;
+    clip-path: polygon(14% 44%, 0 62%, 45% 100%, 100% 18%, 84% 4%, 42% 70%);
+}
+
+.ingesta-config-media input[type="checkbox"]:checked {
+    border-color: var(--blue-600);
+    background: var(--blue-600);
+}
+
+.ingesta-config-media input[type="checkbox"]:checked::after {
+    transform: scale(1);
+}
+
+.ingesta-config-media input[type="checkbox"]:focus-visible {
+    outline: 0.125rem solid rgba(37, 99, 235, 0.35);
+    outline-offset: 0.125rem;
+}
+
+.ingesta-form label {
+    font-size: 0.9rem;
+    color: var(--slate-700);
+    font-weight: 600;
+}
+
+.ingesta-input-group {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 0.625rem;
+}
+
+.ingesta-input-group input {
+    min-width: 0;
+    border-radius: 0.875rem;
+    border: 0.0625rem solid var(--slate-200);
+    padding: 0.75rem 0.875rem;
+    font-size: 0.95rem;
+}
+
+.ingesta-input-group button {
+    border: none;
+    background: var(--slate-900);
+    color: #fff;
+    padding: 0.75rem 1.125rem;
+    border-radius: 0.875rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ingesta-input-group button:hover {
+    transform: translateY(-0.0625rem);
+    box-shadow: 0 0.625rem 1.25rem rgba(var(--slate-900-rgb), 0.15);
+}
+
+.ingesta-divider {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    color: var(--slate-400);
+    font-size: 0.85rem;
+}
+
+.ingesta-divider::before,
+.ingesta-divider::after {
+    content: "";
+    flex: 1;
+    height: 0.0625rem;
+    background: var(--slate-200);
+}
+
+.ingesta-input-group input[type="file"] {
+    padding: 0.55rem 0.875rem;
+    background: var(--slate-50);
+    cursor: pointer;
+}
+
+.ingesta-hint {
+    margin: 0;
+    color: var(--slate-500);
+    font-size: 0.85rem;
+}
+
+@media (max-width: 62rem) {
+    .ingesta-hero {
+        grid-template-columns: minmax(0, 1fr);
+        padding: 1.5rem;
+    }
+
+    .ingesta-steps {
+        grid-template-columns: 1fr;
+    }
+
+    .ingesta-input-group {
+        grid-template-columns: 1fr;
+    }
+
+    .ingesta-config-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 36rem) {
+    .ingesta-page {
+        padding-top: 0;
+    }
+
+    .ingesta-hero {
+        padding: 1rem;
+        border-radius: 1.25rem;
+    }
+
+    .ingesta-card {
+        padding: 1.25rem;
+    }
+}
+
+/*
+   Procesando
+ */
+.ingesta-loading:not([hidden]) {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    justify-content: center;
+    color: var(--slate-600);
+    font-weight: 600;
+    margin-top: 1rem;
+}
+
+.loading-spinner {
+    width: 1.375rem;
+    height: 1.375rem;
+    border: 0.1875rem solid var(--slate-300);
+    border-top-color: var(--blue-600);
+    border-radius: 50%;
+    animation: spin 0.9s linear infinite;
+}

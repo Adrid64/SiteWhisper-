@@ -1,0 +1,75 @@
+<form action="/url" method="post" class="ingesta-form" id="ingesta-form" data-busy="ingesta"
+    data-busy-indicator="ingesta-loading">
+    <input type="hidden" name="origin" value="{{ origin | default('index') }}">
+    <label for="url-input">{{ t(request, 'index.url_label') }}</label>
+    {% if request.session.get("user_email") %}
+    <div class="ingesta-config-row">
+        <button type="button" id="ingesta-config-toggle" class="ingesta-config-toggle" aria-expanded="false"
+            aria-controls="ingesta-config-panel">
+            {{ t(request, 'index.config_toggle') }}
+        </button>
+    </div>
+
+    <div id="ingesta-config-panel" class="ingesta-config-panel" hidden>
+        <div class="ingesta-config-grid">
+            <div class="ingesta-config-item">
+                <label for="crawl-depth">{{ t(request, 'index.crawl_depth') }}</label>
+                <select id="crawl-depth" name="crawl_depth">
+                    {% for depth in range(1, form_limits.depth_max + 1) %}
+                    <option value="{{ depth }}" {% if depth == form_limits.depth_default %}selected{% endif %}>{{ t(request, 'index.depth_one') if depth == 1 else t(request, 'index.depth_many', n=depth) }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+
+            <div class="ingesta-config-item">
+                <label for="max-pages">{{ t(request, 'index.max_pages') }}</label>
+                <input type="number" id="max-pages" name="max_pages" value="{{ form_limits.pages_default }}" min="1"
+                    max="{{ form_limits.pages_max }}">
+            </div>
+
+            <div class="ingesta-config-item">
+                <label for="max-links-per-page">{{ t(request, 'index.max_links_per_page') }} <small>{{ t(request, 'index.no_limit_hint') }}</small></label>
+                <input type="number" id="max-links-per-page" name="max_links_per_page"
+                    value="{{ form_limits.links_default }}" min="0" max="{{ form_limits.links_max }}">
+            </div>
+        </div>
+
+        <label class="ingesta-config-media" for="describe-media">
+            <input type="checkbox" id="describe-media" name="describe_media" value="true">
+            <span>{{ t(request, 'index.describe_media') }}</span>
+        </label>
+    </div>
+    {% endif %}
+
+    <div class="ingesta-input-group">
+        <input id="url-input" type="url" name="url" placeholder="{{ t(request, 'index.url_placeholder') }}"
+            required>
+        <button type="submit" id="ingesta-submit"
+            data-label-default="{{ t(request, 'index.process_button') }}"
+            data-label-loading="{{ t(request, 'index.processing') }}">{{ t(request, 'index.process_button')
+            }}</button>
+    </div>
+</form>
+
+{% if request.session.get("user_email") %}
+<div class="ingesta-divider"><span>{{ t(request, 'index.or') }}</span></div>
+
+<form action="/documents" method="post" enctype="multipart/form-data" class="ingesta-form"
+    id="document-form" data-busy="ingesta" data-busy-indicator="ingesta-loading">
+    <input type="hidden" name="origin" value="{{ origin | default('index') }}">
+    <label for="document-input">{{ t(request, 'index.document_label') }}</label>
+    <div class="ingesta-input-group">
+        <input id="document-input" type="file" name="document" accept="{{ form_limits.document_types }}" required>
+        <button type="submit"
+            data-label-default="{{ t(request, 'index.upload_button') }}"
+            data-label-loading="{{ t(request, 'index.processing') }}">{{ t(request, 'index.upload_button')
+            }}</button>
+    </div>
+    <small class="ingesta-hint">{{ t(request, 'index.document_hint', max_mb=form_limits.document_max_mb) }}</small>
+</form>
+{% endif %}
+
+<div class="ingesta-loading" id="ingesta-loading" hidden>
+    <div class="loading-spinner" aria-hidden="true"></div>
+    <span>{{ t(request, 'index.loading') }}</span>
+</div>

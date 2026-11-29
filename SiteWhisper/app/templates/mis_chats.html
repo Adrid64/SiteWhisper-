@@ -1,0 +1,92 @@
+{% extends "base.html" %}
+
+{% block title %}{{ t(request, 'page_titles.my_chats') }}{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-12">
+        <h1 class="mb-4">{{ t(request, 'mis_chats.title') }}</h1>
+
+        {% if notice %}
+        <div class="alert alert-{{ notice.type }}" role="status">{{ notice.text }}</div>
+        {% endif %}
+
+        {% if sessions %}
+        <p class="text-muted history-help">{{ t(request, 'mis_chats.resync_help') }}</p>
+        <div class="table-responsive">
+            <table class="table table-hover shadow-sm history-table">
+                <thead class="table-light">
+                    <tr>
+                        <th>{{ t(request, 'mis_chats.table_title') }}</th>
+                        <th>{{ t(request, 'mis_chats.table_url') }}</th>
+                        <th>{{ t(request, 'mis_chats.table_date') }}</th>
+                        <th>{{ t(request, 'mis_chats.table_synced') }}</th>
+                        <th>{{ t(request, 'mis_chats.table_actions') }}</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for item in sessions %}
+                    <tr>
+                        <td data-label="{{ t(request, 'mis_chats.table_title') }}">
+                            <strong>{{ item.title }}</strong>
+                        </td>
+                        <td data-label="{{ t(request, 'mis_chats.table_url') }}" class="history-url">
+                            <a href="{{ item.url }}" target="_blank" rel="noopener noreferrer" class="link-primary">
+                                {{ item.url[:50] }}{% if item.url|length > 50 %}...{% endif %}
+                            </a>
+                        </td>
+                        <td data-label="{{ t(request, 'mis_chats.table_date') }}">
+                            <small class="text-muted">
+                                {{ item.created_at[:10] }} {{ item.created_at[11:16] }}
+                            </small>
+                        </td>
+                        <td data-label="{{ t(request, 'mis_chats.table_synced') }}">
+                            <small class="text-muted">
+                                {% if item.synced_at and not item.is_document %}
+                                {{ item.synced_at[:10] }} {{ item.synced_at[11:16] }}
+                                {% else %}
+                                —
+                                {% endif %}
+                            </small>
+                        </td>
+                        <td class="history-actions">
+                            <a href="/chat?url={{ item.url | urlencode }}" class="btn btn-sm btn-outline-primary">
+                                {{ t(request, 'mis_chats.view') }}
+                            </a>
+                            {% if not item.is_document %}
+                            <form method="POST" action="/historial/resync" class="resync-form d-inline"
+                                data-busy="resync">
+                                <input type="hidden" name="url" value="{{ item.url }}">
+                                <button type="submit" class="btn btn-sm btn-outline-secondary"
+                                    title="{{ t(request, 'mis_chats.resync_hint') }}"
+                                    data-label-default="{{ t(request, 'mis_chats.resync') }}"
+                                    data-label-loading="{{ t(request, 'mis_chats.resyncing') }}">
+                                    {{ t(request, 'mis_chats.resync') }}
+                                </button>
+                            </form>
+                            {% endif %}
+                            <form method="POST" action="/chats/{{ item.id }}/delete" class="d-inline"
+                                data-confirm="{{ t(request, 'mis_chats.confirm_body') }}&#10;«{{ item.title }}»">
+                                <button type="submit" class="btn btn-sm btn-outline-danger">
+                                    {{ t(request, 'mis_chats.delete') }}
+                                </button>
+                            </form>
+                        </td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+        {% else %}
+        <div class="alert alert-info" role="alert">
+            <h2 class="h4 alert-heading">{{ t(request, 'mis_chats.no_chats_title') }}</h2>
+            <p>{{ t(request, 'mis_chats.no_chats_body') }}</p>
+        </div>
+        {% endif %}
+
+        <hr class="my-4">
+        <a href="/" class="btn btn-primary">{{ t(request, 'mis_chats.create_new_chat') }}</a>
+    </div>
+</div>
+<script src="/static/js/forms.js?v=1"></script>
+{% endblock %}

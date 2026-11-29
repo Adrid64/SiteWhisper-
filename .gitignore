@@ -1,0 +1,11 @@
+.env
+
+# Memoria
+*.docx
+*.xlsx
+# Diagramas
+SiteWhisper/docs/
+
+# Despliegue en el servidor
+docker-compose.prod.yml
+Caddyfile

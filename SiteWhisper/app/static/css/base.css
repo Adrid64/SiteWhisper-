@@ -1,0 +1,254 @@
+/* 
+   Estilos generales
+*/
+/* Colores que se repiten en varias pantallas */
+:root {
+    --slate-50: #f8fafc;
+    --slate-100: #f1f5f9;
+    --slate-200: #e2e8f0;
+    --slate-300: #cbd5e1;
+    --slate-400: #94a3b8;
+    --slate-400-rgb: 148, 163, 184;
+    --slate-500: #64748b;
+    --slate-600: #475569;
+    --slate-700: #334155;
+    --slate-900: #0f172a;
+    --slate-900-rgb: 15, 23, 42;
+    --blue-600: #2563eb;
+    --indigo-50: #eef2ff;
+    --indigo-600: #4f46e5;
+    --indigo-700: #4338ca;
+    --red-600: #dc2626;
+}
+
+body {
+    font-family: "Trebuchet MS", "Verdana", sans-serif;
+    margin: 0;
+}
+
+/* Menú del usuario en las páginas sin barra de navegación (el chat) */
+.user-menu-floating {
+    position: fixed;
+    top: 0.75rem;
+    right: 1rem;
+    z-index: 1060;
+}
+
+.user-menu-button {
+    border: none;
+    background: transparent;
+    padding: 0;
+    border-radius: 50rem;
+}
+
+.language-flag {
+    width: 1.125rem;
+    height: 1.125rem;
+    display: inline-block;
+    border-radius: 50%;
+    object-fit: cover;
+    flex: 0 0 auto;
+}
+
+.language-flag-inline {
+    width: 1rem;
+    height: 1rem;
+    vertical-align: middle;
+}
+
+.language-active {
+    font-weight: 600;
+}
+
+
+.navbar .btn-outline-primary {
+    --bs-btn-color: var(--bs-link-hover-color);
+    --bs-btn-border-color: var(--bs-link-hover-color);
+}
+
+hr {
+    margin: 1.25rem 0;
+}
+
+/* 
+   Botones
+*/
+.btn-primary {
+    --bs-btn-bg: #1976d2;
+    --bs-btn-border-width: 0;
+    --bs-btn-padding-x: 1.25rem;
+    --bs-btn-padding-y: 0.625rem;
+    --bs-btn-border-radius: 0.25rem;
+}
+
+/* Giro de los indicadores de carga, en el chat y al procesar una web */
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/*
+   Barra de navegación
+*/
+.nav-avatar {
+    width: 2rem;
+    height: 2rem;
+    object-fit: cover;
+}
+
+.nav-avatar-text {
+    width: 2rem;
+    height: 2rem;
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+.user-menu-btn-custom {
+    padding: 0;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #fff;
+    border: 0.125rem solid var(--slate-900);
+    border-radius: 50%;
+    width: 2.75rem;
+    height: 2.75rem;
+    cursor: pointer;
+    box-shadow: 0 0.25rem 0.75rem rgba(var(--slate-900-rgb), 0.25);
+}
+
+.user-menu-avatar-custom {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.user-menu-text-custom {
+    background-color: var(--blue-600);
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+/*
+   Ventana de diálogo
+*/
+.modal-backdrop.show {
+    opacity: 0.55;
+}
+
+.app-dialog .modal-dialog {
+    max-width: 26rem;
+}
+
+.app-dialog {
+    z-index: 1080;
+}
+
+.modal-backdrop {
+    z-index: 1075;
+}
+
+.app-dialog.fade .modal-dialog {
+    transform: scale(0.96);
+    transition: transform 0.15s ease-out;
+}
+
+.app-dialog.show .modal-dialog {
+    transform: none;
+}
+
+.app-dialog.fade {
+    transition: opacity 0.15s linear;
+}
+
+.app-dialog .modal-content {
+    border: none;
+    border-radius: 1.125rem;
+    padding: 0.5rem;
+    box-shadow: 0 1.5rem 3rem rgba(var(--slate-900-rgb), 0.25);
+    font-family: "Trebuchet MS", "Verdana", sans-serif;
+}
+
+.app-dialog .modal-header {
+    border-bottom: none;
+    gap: 0.75rem;
+    padding-bottom: 0.25rem;
+}
+
+.app-dialog .modal-title {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--slate-900);
+}
+
+.app-dialog .modal-body {
+    color: var(--slate-600);
+    white-space: pre-line;
+    padding-top: 0.5rem;
+}
+
+.app-dialog .modal-footer {
+    border-top: none;
+    gap: 0.5rem;
+}
+
+.app-dialog .modal-footer .btn {
+    border-radius: 0.75rem;
+    padding: 0.5rem 1.1rem;
+    font-weight: 600;
+}
+
+.app-dialog-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 auto;
+    width: 2.25rem;
+    height: 2.25rem;
+    border-radius: 50%;
+    font-weight: 700;
+}
+
+.app-dialog[data-kind="danger"] .app-dialog-icon {
+    background: #fee2e2;
+    color: var(--red-600);
+}
+
+.app-dialog[data-kind="danger"] .app-dialog-icon::before {
+    content: "!";
+}
+
+.app-dialog[data-kind="error"] .app-dialog-icon {
+    background: #fef3c7;
+    color: #d97706;
+}
+
+.app-dialog[data-kind="error"] .app-dialog-icon::before {
+    content: "×";
+    font-size: 1.3rem;
+    line-height: 1;
+}
+
+.skip-link:focus {
+    position: absolute;
+    top: 0.5rem;
+    left: 0.5rem;
+    z-index: 1100;
+    padding: 0.5rem 1rem;
+    background: #fff;
+    color: var(--bs-link-hover-color);
+    border-radius: 0.375rem;
+    box-shadow: 0 0.25rem 0.75rem rgba(0, 0, 0, 0.15);
+}
+
+main:focus {
+    outline: none;
+}

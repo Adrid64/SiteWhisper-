@@ -1,0 +1,586 @@
+{
+ "summary": {
+  "Vectorial": {
+   "all": {
+    "recall@1": 0.4166666666666667,
+    "recall@5": 0.6666666666666666,
+    "recall@20": 1.0,
+    "mrr": 0.5417162698412699,
+    "recall@5_ci": [
+     0.4166666666666667,
+     0.9166666666666666
+    ]
+   },
+   "exacta": {
+    "recall@1": 0.6666666666666666,
+    "recall@5": 1.0,
+    "recall@20": 1.0,
+    "mrr": 0.8055555555555555,
+    "recall@5_ci": [
+     1.0,
+     1.0
+    ]
+   },
+   "conceptual": {
+    "recall@1": 0.16666666666666666,
+    "recall@5": 0.3333333333333333,
+    "recall@20": 1.0,
+    "mrr": 0.27787698412698414,
+    "recall@5_ci": [
+     0.0,
+     0.6666666666666666
+    ]
+   }
+  },
+  "BM25 (stemmer en español)": {
+   "all": {
+    "recall@1": 0.0,
+    "recall@5": 0.5,
+    "recall@20": 0.8333333333333334,
+    "mrr": 0.25148809523809523,
+    "recall@5_ci": [
+     0.25,
+     0.75
+    ]
+   },
+   "exacta": {
+    "recall@1": 0.0,
+    "recall@5": 0.5,
+    "recall@20": 1.0,
+    "mrr": 0.2986111111111111,
+    "recall@5_ci": [
+     0.16666666666666666,
+     0.8333333333333334
+    ]
+   },
+   "conceptual": {
+    "recall@1": 0.0,
+    "recall@5": 0.5,
+    "recall@20": 0.6666666666666666,
+    "mrr": 0.2043650793650794,
+    "recall@5_ci": [
+     0.16666666666666666,
+     0.8333333333333334
+    ]
+   }
+  },
+  "BM25 (stemmer en inglés)": {
+   "all": {
+    "recall@1": 0.16666666666666666,
+    "recall@5": 0.5,
+    "recall@20": 0.9166666666666666,
+    "mrr": 0.35142496392496386,
+    "recall@5_ci": [
+     0.25,
+     0.75
+    ]
+   },
+   "exacta": {
+    "recall@1": 0.16666666666666666,
+    "recall@5": 0.5,
+    "recall@20": 1.0,
+    "mrr": 0.37103174603174605,
+    "recall@5_ci": [
+     0.16666666666666666,
+     0.8333333333333334
+    ]
+   },
+   "conceptual": {
+    "recall@1": 0.16666666666666666,
+    "recall@5": 0.5,
+    "recall@20": 0.8333333333333334,
+    "mrr": 0.33181818181818185,
+    "recall@5_ci": [
+     0.16666666666666666,
+     0.8333333333333334
+    ]
+   }
+  },
+  "Híbrida (stemmer en español)": {
+   "all": {
+    "recall@1": 0.3333333333333333,
+    "recall@5": 0.8333333333333334,
+    "recall@20": 0.9166666666666666,
+    "mrr": 0.5041666666666665,
+    "recall@5_ci": [
+     0.5833333333333334,
+     1.0
+    ]
+   },
+   "exacta": {
+    "recall@1": 0.5,
+    "recall@5": 1.0,
+    "recall@20": 1.0,
+    "mrr": 0.6527777777777778,
+    "recall@5_ci": [
+     1.0,
+     1.0
+    ]
+   },
+   "conceptual": {
+    "recall@1": 0.16666666666666666,
+    "recall@5": 0.6666666666666666,
+    "recall@20": 0.8333333333333334,
+    "mrr": 0.35555555555555557,
+    "recall@5_ci": [
+     0.3333333333333333,
+     1.0
+    ]
+   }
+  },
+  "Híbrida (stemmer en inglés)": {
+   "all": {
+    "recall@1": 0.3333333333333333,
+    "recall@5": 0.75,
+    "recall@20": 1.0,
+    "mrr": 0.5017195767195767,
+    "recall@5_ci": [
+     0.5,
+     1.0
+    ]
+   },
+   "exacta": {
+    "recall@1": 0.5,
+    "recall@5": 1.0,
+    "recall@20": 1.0,
+    "mrr": 0.6388888888888888,
+    "recall@5_ci": [
+     1.0,
+     1.0
+    ]
+   },
+   "conceptual": {
+    "recall@1": 0.16666666666666666,
+    "recall@5": 0.5,
+    "recall@20": 1.0,
+    "mrr": 0.36455026455026457,
+    "recall@5_ci": [
+     0.16666666666666666,
+     0.8333333333333334
+    ]
+   }
+  }
+ },
+ "configs": {
+  "Vectorial": {
+   "per_question": {
+    "en-ss-01": {
+     "recip_rank": 1.0,
+     "success_1": 1.0,
+     "success_5": 1.0,
+     "success_20": 1.0
+    },
+    "en-ss-02": {
+     "recip_rank": 0.3333333333333333,
+     "success_1": 0.0,
+     "success_5": 1.0,
+     "success_20": 1.0
+    },
+    "en-ss-03": {
+     "recip_rank": 0.0625,
+     "success_1": 0.0,
+     "success_5": 0.0,
+     "success_20": 1.0
+    },
+    "en-ss-04": {
+     "recip_rank": 0.07142857142857142,
+     "success_1": 0.0,
+     "success_5": 0.0,
+     "success_20": 1.0
+    },
+    "en-ss-05": {
+     "recip_rank": 1.0,
+     "success_1": 1.0,
+     "success_5": 1.0,
+     "success_20": 1.0
+    },
+    "en-ss-06": {
+     "recip_rank": 0.5,
+     "success_1": 0.0,
+     "success_5": 1.0,
+     "success_20": 1.0
+    },
+    "en-ue-01": {
+     "recip_rank": 1.0,
+     "success_1": 1.0,
+     "success_5": 1.0,
+     "success_20": 1.0
+    },
+    "en-ue-02": {
+     "recip_rank": 0.2,
+     "success_1": 0.0,
+     "success_5": 1.0,
+     "success_20": 1.0
+    },
+    "en-ue-03": {
+     "recip_rank": 0.16666666666666666,
+     "success_1": 0.0,
+     "success_5": 0.0,
+     "success_20": 1.0
+    },
+    "en-ue-04": {
+     "recip_rank": 1.0,
+     "success_1": 1.0,
+     "success_5": 1.0,
+     "success_20": 1.0
+    },
+    "en-ue-05": {
+     "recip_rank": 1.0,
+     "success_1": 1.0,
+     "success_5": 1.0,
+     "success_20": 1.0
+    },
+    "en-ue-06": {
+     "recip_rank": 0.16666666666666666,
+     "success_1": 0.0,
+     "success_5": 0.0,
+     "success_20": 1.0
+    }
+   },
+   "latency_ms": 17.653700004302664
+  },
+  "BM25 (stemmer en español)": {
+   "per_question": {
+    "en-ss-01": {
+     "recip_rank": 0.5,
+     "success_1": 0.0,
+     "success_5": 1.0,
+     "success_20": 1.0
+    },
+    "en-ss-02": {
+     "recip_rank": 0.16666666666666666,
+     "success_1": 0.0,
+     "success_5": 0.0,
+     "success_20": 1.0
+    },
+    "en-ss-03": {
+     "recip_rank": 0.0,
+     "success_1": 0.0,
+     "success_5": 0.0,
+     "success_20": 0.0
+    },
+    "en-ss-04": {
+     "recip_rank": 0.14285714285714285,
+     "success_1": 0.0,
+     "success_5": 0.0,
+     "success_20": 1.0
+    },
+    "en-ss-05": {
+     "recip_rank": 0.25,
+     "success_1": 0.0,
+     "success_5": 1.0,
+     "success_20": 1.0
+    },
+    "en-ss-06": {
+     "recip_rank": 0.16666666666666666,
+     "success_1": 0.0,
+     "success_5": 0.0,
+     "success_20": 1.0
+    },
+    "en-ue-01": {
+     "recip_rank": 0.5,
+     "success_1": 0.0,
+     "success_5": 1.0,
+     "success_20": 1.0
+    },
+    "en-ue-02": {
+     "recip_rank": 0.3333333333333333,
+     "success_1": 0.0,
+     "success_5": 1.0,
+     "success_20": 1.0
+    },
+    "en-ue-03": {
+     "recip_rank": 0.0,
+     "success_1": 0.0,
+     "success_5": 0.0,
+     "success_20": 0.0
+    },
+    "en-ue-04": {
+     "recip_rank": 0.125,
+     "success_1": 0.0,
+     "success_5": 0.0,
+     "success_20": 1.0
+    },
+    "en-ue-05": {
+     "recip_rank": 0.3333333333333333,
+     "success_1": 0.0,
+     "success_5": 1.0,
+     "success_20": 1.0
+    },
+    "en-ue-06": {
+     "recip_rank": 0.5,
+     "success_1": 0.0,
+     "success_5": 1.0,
+     "success_20": 1.0
+    }
+   },
+   "latency_ms": 1.4812060035183094
+  },
+  "BM25 (stemmer en inglés)": {
+   "per_question": {
+    "en-ss-01": {
+     "recip_rank": 0.5,
+     "success_1": 0.0,
+     "success_5": 1.0,
+     "success_20": 1.0
+    },
+    "en-ss-02": {
+     "recip_rank": 0.16666666666666666,
+     "success_1": 0.0,
+     "success_5": 0.0,
+     "success_20": 1.0
+    },
+    "en-ss-03": {
+     "recip_rank": 0.06666666666666667,
+     "success_1": 0.0,
+     "success_5": 0.0,
+     "success_20": 1.0
+    },
+    "en-ss-04": {
+     "recip_rank": 0.09090909090909091,
+     "success_1": 0.0,
+     "success_5": 0.0,
+     "success_20": 1.0
+    },
+    "en-ss-05": {
+     "recip_rank": 1.0,
+     "success_1": 1.0,
+     "success_5": 1.0,
+     "success_20": 1.0
+    },
+    "en-ss-06": {
+     "recip_rank": 0.08333333333333333,
+     "success_1": 0.0,
+     "success_5": 0.0,
+     "success_20": 1.0
+    },
+    "en-ue-01": {
+     "recip_rank": 1.0,
+     "success_1": 1.0,
+     "success_5": 1.0,
+     "success_20": 1.0
+    },
+    "en-ue-02": {
+     "recip_rank": 0.3333333333333333,
+     "success_1": 0.0,
+     "success_5": 1.0,
+     "success_20": 1.0
+    },
+    "en-ue-03": {
+     "recip_rank": 0.0,
+     "success_1": 0.0,
+     "success_5": 0.0,
+     "success_20": 0.0
+    },
+    "en-ue-04": {
+     "recip_rank": 0.14285714285714285,
+     "success_1": 0.0,
+     "success_5": 0.0,
+     "success_20": 1.0
+    },
+    "en-ue-05": {
+     "recip_rank": 0.3333333333333333,
+     "success_1": 0.0,
+     "success_5": 1.0,
+     "success_20": 1.0
+    },
+    "en-ue-06": {
+     "recip_rank": 0.5,
+     "success_1": 0.0,
+     "success_5": 1.0,
+     "success_20": 1.0
+    }
+   },
+   "latency_ms": 1.4409050018002745
+  },
+  "Híbrida (stemmer en español)": {
+   "per_question": {
+    "en-ss-01": {
+     "recip_rank": 1.0,
+     "success_1": 1.0,
+     "success_5": 1.0,
+     "success_20": 1.0
+    },
+    "en-ss-02": {
+     "recip_rank": 0.3333333333333333,
+     "success_1": 0.0,
+     "success_5": 1.0,
+     "success_20": 1.0
+    },
+    "en-ss-03": {
+     "recip_rank": 0.0,
+     "success_1": 0.0,
+     "success_5": 0.0,
+     "success_20": 0.0
+    },
+    "en-ss-04": {
+     "recip_rank": 0.2,
+     "success_1": 0.0,
+     "success_5": 1.0,
+     "success_20": 1.0
+    },
+    "en-ss-05": {
+     "recip_rank": 1.0,
+     "success_1": 1.0,
+     "success_5": 1.0,
+     "success_20": 1.0
+    },
+    "en-ss-06": {
+     "recip_rank": 0.3333333333333333,
+     "success_1": 0.0,
+     "success_5": 1.0,
+     "success_20": 1.0
+    },
+    "en-ue-01": {
+     "recip_rank": 1.0,
+     "success_1": 1.0,
+     "success_5": 1.0,
+     "success_20": 1.0
+    },
+    "en-ue-02": {
+     "recip_rank": 0.5,
+     "success_1": 0.0,
+     "success_5": 1.0,
+     "success_20": 1.0
+    },
+    "en-ue-03": {
+     "recip_rank": 0.1,
+     "success_1": 0.0,
+     "success_5": 0.0,
+     "success_20": 1.0
+    },
+    "en-ue-04": {
+     "recip_rank": 0.25,
+     "success_1": 0.0,
+     "success_5": 1.0,
+     "success_20": 1.0
+    },
+    "en-ue-05": {
+     "recip_rank": 1.0,
+     "success_1": 1.0,
+     "success_5": 1.0,
+     "success_20": 1.0
+    },
+    "en-ue-06": {
+     "recip_rank": 0.3333333333333333,
+     "success_1": 0.0,
+     "success_5": 1.0,
+     "success_20": 1.0
+    }
+   },
+   "latency_ms": 19.00924100118573
+  },
+  "Híbrida (stemmer en inglés)": {
+   "per_question": {
+    "en-ss-01": {
+     "recip_rank": 1.0,
+     "success_1": 1.0,
+     "success_5": 1.0,
+     "success_20": 1.0
+    },
+    "en-ss-02": {
+     "recip_rank": 0.3333333333333333,
+     "success_1": 0.0,
+     "success_5": 1.0,
+     "success_20": 1.0
+    },
+    "en-ss-03": {
+     "recip_rank": 0.1111111111111111,
+     "success_1": 0.0,
+     "success_5": 0.0,
+     "success_20": 1.0
+    },
+    "en-ss-04": {
+     "recip_rank": 0.14285714285714285,
+     "success_1": 0.0,
+     "success_5": 0.0,
+     "success_20": 1.0
+    },
+    "en-ss-05": {
+     "recip_rank": 1.0,
+     "success_1": 1.0,
+     "success_5": 1.0,
+     "success_20": 1.0
+    },
+    "en-ss-06": {
+     "recip_rank": 0.25,
+     "success_1": 0.0,
+     "success_5": 1.0,
+     "success_20": 1.0
+    },
+    "en-ue-01": {
+     "recip_rank": 1.0,
+     "success_1": 1.0,
+     "success_5": 1.0,
+     "success_20": 1.0
+    },
+    "en-ue-02": {
+     "recip_rank": 0.5,
+     "success_1": 0.0,
+     "success_5": 1.0,
+     "success_20": 1.0
+    },
+    "en-ue-03": {
+     "recip_rank": 0.1,
+     "success_1": 0.0,
+     "success_5": 0.0,
+     "success_20": 1.0
+    },
+    "en-ue-04": {
+     "recip_rank": 0.25,
+     "success_1": 0.0,
+     "success_5": 1.0,
+     "success_20": 1.0
+    },
+    "en-ue-05": {
+     "recip_rank": 1.0,
+     "success_1": 1.0,
+     "success_5": 1.0,
+     "success_20": 1.0
+    },
+    "en-ue-06": {
+     "recip_rank": 0.3333333333333333,
+     "success_1": 0.0,
+     "success_5": 1.0,
+     "success_20": 1.0
+    }
+   },
+   "latency_ms": 15.941152996674646
+  }
+ },
+ "spanish": {
+  "count": 25,
+  "configs": {
+   "Vectorial": {
+    "recall@1": 0.4,
+    "recall@5": 0.8,
+    "recall@20": 0.96,
+    "mrr": 0.5709444444444444,
+    "recall@5_ci": [
+     0.64,
+     0.96
+    ]
+   },
+   "BM25 (stemmer en español)": {
+    "recall@1": 0.4,
+    "recall@5": 0.8,
+    "recall@20": 0.96,
+    "mrr": 0.5593433583959899,
+    "recall@5_ci": [
+     0.64,
+     0.96
+    ]
+   },
+   "Híbrida (stemmer en español)": {
+    "recall@1": 0.52,
+    "recall@5": 0.84,
+    "recall@20": 0.96,
+    "mrr": 0.6538388278388276,
+    "recall@5_ci": [
+     0.68,
+     0.96
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,24 @@
+services:
+  sitewhisper:
+    build: ./SiteWhisper
+    ports:
+      - "8000:8000"
+    env_file:
+      - ./SiteWhisper/.env
+    volumes:
+      - ./SiteWhisper:/app
+    command: [ "uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8000", "--reload" ]
+    environment:
+      - CHROMA_HOST=chromadb
+    depends_on:
+      - chromadb
+
+  chromadb:
+    image: ghcr.io/chroma-core/chroma:1.4.1
+    ports:
+      - "8001:8000"
+    volumes:
+      - chroma_data:/data
+
+volumes:
+  chroma_data:

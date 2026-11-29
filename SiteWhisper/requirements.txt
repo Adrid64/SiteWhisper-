@@ -1,0 +1,21 @@
+# Dependencias directas de la aplicación. Las versiones de todas, también las indirectas,
+# están en constraints.txt.
+fastapi==0.142.2
+uvicorn[standard]==0.54.0
+pydantic[email]==2.13.5
+python-dotenv==1.2.4
+chromadb==1.5.9
+crawl4ai==0.9.4
+sentence-transformers==6.1.0
+PyStemmer==3.1.0
+bm25s==0.3.12
+jinja2==3.1.6
+python-multipart==0.0.32
+itsdangerous==2.2.0
+pymupdf4llm==1.28.2
+pymupdf==1.28.2
+aiohttp==3.14.3
+protego==0.7.0
+langchain-google-genai==4.4.0
+langchain-openai==1.6.7
+cryptography==50.0.2

@@ -1,0 +1,161 @@
+{% extends "base.html" %}
+
+{% block title %}{{ t(request, 'db.page_title') }}{% endblock %}
+
+{% block content %}
+{# Filas de un nivel del árbol de URLs. Cada página con subpáginas va seguida de una tabla
+   anidada con ellas, que el botón pliega o despliega #}
+{% macro url_rows(nodes, prefix, level) %}
+{% for node in nodes %}
+{% set node_id = prefix ~ "-" ~ loop.index %}
+<tr class="{{ 'url-node-root' if level == 1 else 'url-node-child' }}" id="{{ node_id }}">
+    <td>
+        {% if level > 1 %}
+        <span class="url-indent url-indent-{{ node.depth }}"></span>
+        {% endif %}
+        {% if node.children %}
+        <button type="button" class="url-toggle" aria-controls="{{ node_id }}-children"
+            aria-expanded="true" aria-label="{{ t(request, 'db.toggle_subpages') }}">▼</button>
+        {% else %}
+        <span class="url-spacer"></span>
+        {% endif %}
+        <a class="url-link" href="{{ node.url }}" target="_blank" rel="noopener">{{ node.url }}</a>
+        <span class="url-depth-badge">{{ t(request, 'db.root') if level == 1 else t(request, 'db.depth') ~ ' ' ~ node.depth }}</span>
+    </td>
+    <td>{{ node.title }}</td>
+    <td>{{ node.owner }}</td>
+    <td>{{ node.depth }}</td>
+    <td>{{ node.created_at }}</td>
+</tr>
+{% if node.children %}
+<tr>
+    <td colspan="5" class="p-0">
+        <table class="url-tree url-child-group" id="{{ node_id }}-children">
+            <tbody>
+                {{ url_rows(node.children, node_id, level + 1) }}
+            </tbody>
+        </table>
+    </td>
+</tr>
+{% endif %}
+{% endfor %}
+{% endmacro %}
+
+<section class="db-page">
+    <div class="db-header">
+        <h1>{{ t(request, 'db.title') }}</h1>
+        <p>{{ t(request, 'db.description') }}</p>
+    </div>
+
+    <form method="get" action="/admin/db" class="db-filters">
+        <div class="db-filter-item">
+            <label for="db">{{ t(request, 'db.database') }}</label>
+            <select id="db" name="db" class="auto-submit">
+                {% for option in db_options %}
+                <option value="{{ option }}" {% if option==db %}selected{% endif %}>{{ option }}</option>
+                {% endfor %}
+            </select>
+        </div>
+
+        <div class="db-filter-item">
+            <label for="table">{{ t(request, 'db.table') }}</label>
+            <select id="table" name="table" class="auto-submit">
+                {% for table_name in tables %}
+                <option value="{{ table_name }}" {% if table_name==selected_table %}selected{% endif %}>{{ table_name }}
+                </option>
+                {% endfor %}
+            </select>
+        </div>
+
+        <div class="db-filter-item db-filter-limit">
+            <label for="limit">{{ t(request, 'db.limit') }}</label>
+            <input id="limit" type="number" name="limit" min="10" max="500" value="{{ limit }}">
+        </div>
+
+        <div class="db-filter-item db-filter-submit">
+            <button type="submit">{{ t(request, 'db.update') }}</button>
+        </div>
+    </form>
+
+    {% if error %}
+    <div class="alert alert-danger mt-3">{{ error }}</div>
+    {% endif %}
+
+    {% if selected_table %}
+    <div class="db-stats">
+        <div>
+            <span class="db-stat-label">{{ t(request, 'db.stat_table') }}</span>
+            <strong>{{ selected_table }}</strong>
+        </div>
+        <div>
+            <span class="db-stat-label">{{ t(request, 'db.stat_total_rows') }}</span>
+            <strong>{{ row_count }}</strong>
+        </div>
+        <div>
+            <span class="db-stat-label">{{ t(request, 'db.stat_showing') }}</span>
+            <strong>{% if is_url_tree %}{{ url_tree|length }} {{ t(request, 'db.roots') }}{% else %}{{ rows|length }}{%
+                endif %}</strong>
+        </div>
+    </div>
+
+    {% if is_url_tree %}
+    {# Árbol de URLs: cada raíz con sus subpáginas, que se pueden plegar #}
+    <div class="db-table-wrapper">
+        <table class="url-tree">
+            <thead>
+                <tr>
+                    <th>URL</th>
+                    <th>{{ t(request, 'db.url_title') }}</th>
+                    <th>{{ t(request, 'db.user') }}</th>
+                    <th>{{ t(request, 'db.depth') }}</th>
+                    <th>{{ t(request, 'db.created') }}</th>
+                </tr>
+            </thead>
+            <tbody id="url-tree-body">
+                {% if url_tree %}
+                {{ url_rows(url_tree, "node", 1) }}
+                {% else %}
+                <tr>
+                    <td colspan="5">{{ t(request, 'db.no_urls') }}</td>
+                </tr>
+                {% endif %}
+            </tbody>
+        </table>
+    </div>
+
+    {% else %}
+    {# Resto de tablas: vista plana #}
+    <div class="db-table-wrapper">
+        <table class="table table-striped table-hover db-table">
+            <thead>
+                <tr>
+                    {% for column in columns %}
+                    <th>{{ column }}</th>
+                    {% endfor %}
+                </tr>
+            </thead>
+            <tbody>
+                {% if rows %}
+                {% for row in rows %}
+                <tr>
+                    {% for column in columns %}
+                    <td>{{ row[column] }}</td>
+                    {% endfor %}
+                </tr>
+                {% endfor %}
+                {% else %}
+                <tr>
+                    <td colspan="{{ columns|length if columns else 1 }}">{{ t(request, 'db.no_records') }}</td>
+                </tr>
+                {% endif %}
+            </tbody>
+        </table>
+    </div>
+    {% endif %}
+    {% else %}
+    <div class="alert alert-secondary mt-3">{{ t(request, 'db.no_tables') }}</div>
+    {% endif %}
+</section>
+
+<script src="/static/js/admin.js?v=2"></script>
+{% endblock %}

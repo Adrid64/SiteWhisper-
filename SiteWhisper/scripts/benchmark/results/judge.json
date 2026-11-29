@@ -1,0 +1,1771 @@
+{
+  "ss-01": {
+    "answer": "El sistema solar se formó hace 4568 millones de años [1]. También se menciona que se formó hace unos 4600 millones de años [10][12][13][14].",
+    "evaluation": {
+      "question": "¿Hace cuántos años se formó el sistema solar?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "Las cifras 4568 y 4600 millones de años aparecen en los pasajes recuperados y están citadas correctamente."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "La respuesta no introduce información no presente en las fuentes; es fiel al contenido."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Responde directamente la pregunta indicando la edad del Sistema Solar y menciona ambas estimaciones relevantes."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye los hechos clave (edad del Sistema Solar) de forma precisa."
+        }
+      ]
+    },
+    "judge": "openai/gpt-oss-120b"
+  },
+  "ss-02": {
+    "answer": "La heliopausa es la región de interacción entre el viento solar y el medio interestelar, y determina los límites de influencia del Sol [1].",
+    "evaluation": {
+      "question": "¿Qué zona marca hasta dónde llega la influencia del Sol?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "La respuesta menciona la heliopausa y su función de limitar la influencia solar, información respaldada por el pasaje citado."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "No se añaden datos inventados; la información corresponde al contenido de la fuente."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 3,
+          "comments": "Falta mencionar la distancia aproximada (≈100 UA) que indica el pasaje y la respuesta de referencia."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 3,
+          "comments": "Incluye la definición de heliopausa pero omite el dato clave de su ubicación a ~100 UA."
+        }
+      ]
+    },
+    "judge": "openai/gpt-oss-120b"
+  },
+  "ss-03": {
+    "answer": "Plutón dejó de ser considerado un planeta el 24 de agosto de 2006 [1].",
+    "evaluation": {
+      "question": "¿En qué fecha dejó Plutón de considerarse un planeta?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "La respuesta está respaldada por el pasaje que indica claramente la fecha del 24 de agosto de 2006."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "No se añaden datos inventados; la información coincide con la referencia."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Responde completamente la pregunta al proporcionar la fecha solicitada."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye el hecho clave de la fecha exacta sin errores."
+        }
+      ]
+    },
+    "judge": "openai/gpt-oss-120b"
+  },
+  "ss-04": {
+    "answer": "Los objetos transneptunianos que se encuentran más allá de la órbita de Neptuno están formados principalmente por agua, amoníaco y metano [1].",
+    "evaluation": {
+      "question": "¿De qué materiales están hechos los cuerpos que hay más allá de Neptuno?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "La respuesta está respaldada por el pasaje que indica que los objetos transneptunianos están formados por agua, amoníaco y metano."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "No se añaden datos inventados; la información coincide con la fuente citada."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Responde a la pregunta indicando los materiales principales sin omitir información esencial."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye correctamente los tres componentes clave: agua, amoníaco y metano."
+        }
+      ]
+    },
+    "judge": "openai/gpt-oss-120b"
+  },
+  "ss-05": {
+    "answer": "Los cometas tienen su origen en el cinturón de Kuiper y la nube de Oort [1].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "¿De qué regiones proceden los cometas?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "La respuesta se basa en el pasaje que indica que los cometas tienen su origen en el cinturón de Kuiper y la nube de Oort."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "La información proporcionada coincide exactamente con la respuesta de referencia y no introduce datos inventados."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Se mencionan todas las regiones relevantes (cinturón de Kuiper y nube de Oort) solicitadas por la pregunta."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye los hechos atómicos clave: los cometas provienen del cinturón de Kuiper y de la nube de Oort."
+        }
+      ]
+    }
+  },
+  "ss-06": {
+    "answer": "La estrella (el Sol) concentra el 99,86% de la masa del sistema solar [3][4][5].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "¿Qué porcentaje de la masa del sistema solar está en el Sol?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "La respuesta está respaldada por el pasaje que indica que el Sol concentra el 99,86 % de la masa del sistema solar."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "No se introducen datos inventados; el porcentaje coincide con la referencia y la fuente."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Responde directamente al porcentaje solicitado sin omitir información relevante."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye el dato clave del 99,86 % de la masa solar."
+        }
+      ]
+    }
+  },
+  "ss-07": {
+    "answer": "El astrónomo polaco Nicolás Copérnico rompió con la idea de que la Tierra era el centro del universo, causando una revolución en la astronomía a nivel mundial y por lo cual es considerado el padre de la astronomía moderna [22][23]. Aunque el griego Aristarco y el matemático hindú Aryabhata presentaron la teoría heliocéntrica anteriormente, ningún astrónomo desafió realmente el modelo geocéntrico hasta Copérnico [22].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "¿Quién rompió con la idea de que la Tierra era el centro del universo?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "El texto está respaldado por los pasajes que mencionan a Copérnico como quien introdujo el modelo heliocéntrico y rompió la visión geocéntrica."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "No hay información inventada; la respuesta refleja fielmente lo que indican las fuentes, aunque añade contexto adicional sin ser erróneo."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Responde directamente la pregunta indicando a Copérnico y, de forma complementaria, menciona que otros habían propuesto ideas heliocéntricas pero sin desafiar el modelo hasta él."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye los hechos clave: Nicolás Copérnico, astrónomo polaco, rompe la idea geocéntrica y es considerado padre de la astronomía moderna."
+        }
+      ]
+    }
+  },
+  "ss-08": {
+    "answer": "Ganímedes tiene un diámetro de 5262 km [1].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "¿Qué diámetro tiene Ganímedes?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "La respuesta está respaldada por el pasaje que indica que Ganímedes tiene 5262 km de diámetro."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "No hay información inventada; el dato coincide con la referencia y la fuente."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Responde exactamente lo que se pregunta, sin omitir nada relevante."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye el hecho clave del diámetro (5262 km) correctamente."
+        }
+      ]
+    }
+  },
+  "ss-09": {
+    "answer": "En un modelo reducido en el que el Sol esté representado por una pelota de 220mm de diámetro, la Tierra estaría a 23,6m de distancia [1].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "Si el Sol fuera una pelota de unos 20 centímetros, ¿a qué distancia quedaría nuestro planeta?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "La respuesta está sustentada por el pasaje recuperado que indica que a escala 220 mm el planeta está a 23,6 m; se cita la fuente [1]."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "No se añaden datos inventados; la distancia coincide exactamente con la información del pasaje."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Responde directamente la distancia solicitada; aunque el pasaje menciona el diámetro terrestre, la pregunta solo pide la distancia, por lo que la respuesta es completa."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye el hecho clave del modelo a escala (sol 220 mm) y la distancia 23,6 m, que son los datos esenciales."
+        }
+      ]
+    }
+  },
+  "ss-10": {
+    "answer": "Los planetas rocosos son Mercurio, Venus, la Tierra y Marte [1]. También son llamados planetas terrestres [1]. Están compuestos principalmente por roca y metal [7][8].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "¿Qué planetas son rocosos?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "La respuesta lista Mercurio, Venus, Tierra y Marte y menciona su composición, información presente en los pasajes recuperados."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "No hay información inventada; los datos coinciden con la referencia y las fuentes."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Responde la pregunta proporcionando todos los planetas rocosos y añade información adicional pertinente."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye los hechos clave: los cuatro planetas interiores y su naturaleza rocosa y terrestre."
+        }
+      ]
+    }
+  },
+  "ss-11": {
+    "answer": "El posible noveno planeta recibió el nombre provisional de Phattie [1][18].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "¿Qué nombre provisional recibió el posible noveno planeta?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "El nombre se menciona en el pasaje recuperado, que indica que el posible noveno planeta recibió el nombre provisional de Phattie."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "La respuesta se limita a la información solicitada y no introduce datos no presentes en la fuente."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Responde completamente la pregunta al proporcionar el nombre provisional solicitado."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye el hecho clave de que el nombre provisional es Phattie."
+        }
+      ]
+    }
+  },
+  "ss-12": {
+    "answer": "El Sol permanecerá en la fase de secuencia principal aproximadamente otros 5000 millones de años [1]. Esto marcará el final de su estancia en esta fase cuando todo el hidrógeno de su núcleo se haya convertido en helio [51].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "¿Cuánto le queda al Sol antes de salir de su fase actual?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "La respuesta está respaldada por los pasajes recuperados que indican que al Sol le quedan aproximadamente 5 000 millones de años en la secuencia principal."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "No se introducen datos inventados; la información coincide con las fuentes citadas."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Responde directamente la pregunta proporcionando el tiempo restante y añade información adicional pertinente sin omitir nada esencial."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye el dato clave de \"5000 millones de años\" de forma correcta y precisa."
+        }
+      ]
+    }
+  },
+  "ip-01": {
+    "answer": "El desarrollo del iPhone tuvo un costo de 150 millones de dólares [1].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "¿Cuánto costó desarrollar el iPhone?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "El dato de 150 millones de dólares está presente en el pasaje recuperado y se cita correctamente."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "La respuesta reproduce fielmente la información del pasaje sin añadir contenido inventado."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Responde directamente a la pregunta proporcionando el costo solicitado y nada más es necesario."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye el hecho clave del costo de desarrollo (150 millones de dólares) de forma precisa."
+        }
+      ]
+    }
+  },
+  "ip-02": {
+    "answer": "Durante el desarrollo del iPhone, el nombre clave con el que se denominó fue “purple2” [1].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "¿Cuál fue el nombre en clave del iPhone durante su desarrollo?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "El nombre \"purple2\" aparece en el pasaje recuperado y la respuesta lo cita directamente."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "La respuesta reproduce fielmente la información del pasaje sin añadir datos no soportados."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Responde exactamente lo que pide la pregunta, proporcionando el único dato requerido."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye el hecho clave del codename \"purple2\" de forma correcta."
+        }
+      ]
+    }
+  },
+  "ip-03": {
+    "answer": "El primer modelo de iPhone tenía 128 MB de memoria RAM [1].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "¿Cuánta memoria de trabajo tenía el primer modelo?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "La respuesta está respaldada por el pasaje que indica 128 MB de RAM y se cita con [1]."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "No se añaden datos inventados; la información coincide con la referencia."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Responde exactamente la cantidad solicitada sin omitir detalles relevantes."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye el hecho clave de 128 MB de memoria RAM."
+        }
+      ]
+    }
+  },
+  "ip-04": {
+    "answer": "La pantalla del primer iPhone tenía una resolución de 320 x 480 píxeles [1].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "¿Qué resolución tenía la pantalla del primer iPhone?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "La respuesta está respaldada por el pasaje que indica resolución 320 x 480 píxeles."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "No hay información inventada; coincide con la referencia."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Responde exactamente lo que se pregunta, sin omitir datos relevantes."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye el hecho clave de la resolución correctamente."
+        }
+      ]
+    }
+  },
+  "ip-05": {
+    "answer": "El chip Apple N1, presentado con la línea del iPhone 17, integra Wi-Fi 7, Bluetooth 6 y el protocolo de hogar inteligente Thread en un único die de silicio [1][24].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "¿Qué conexiones inalámbricas reúne el chip de red de Apple presentado con el iPhone 17?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "La respuesta está respaldada por los pasajes citados que indican que el chip N1 integra Wi‑Fi 7, Bluetooth 6 y Thread."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "No se introducen datos falsos; la información coincide con la referencia y con las fuentes."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Se enumeran todas las conexiones inalámbricas solicitadas: Wi‑Fi 7, Bluetooth 6 y Thread."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye los hechos atómicos clave (chip N1 y sus tres tecnologías inalámbricas) correctamente."
+        }
+      ]
+    }
+  },
+  "ip-06": {
+    "answer": "En comparación con los chips Broadcom utilizados en el iPhone 16, el N1 ofrece velocidades de descarga y subida hasta un 40% superiores a nivel global, y hasta un 60% en condiciones de señal débil [25][24].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "¿Cuánto más rápido descarga el chip de red nuevo frente a los de Broadcom?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "La respuesta está respaldada por los pasajes recuperados que indican un 40 % de mejora global y 60 % en señal débil, con referencias citadas."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "No se introducen datos inventados; la información coincide con la referencia y el texto fuente."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Responde directamente a la pregunta y aporta ambos valores de mejora (global y en señal débil), cubriendo todo lo solicitado."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye los hechos clave: 40 % más rápido a nivel global y 60 % más rápido en condiciones de señal débil."
+        }
+      ]
+    }
+  },
+  "ip-07": {
+    "answer": "No, la batería del iPhone no es sustituible por el usuario. Para reemplazarla, es necesario abrir el iPhone y exponer el hardware interno [1].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "¿Puedo cambiar yo mismo la pila del teléfono?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "Respuesta está respaldada por el pasaje que indica que la batería no es sustituible por el usuario y requiere abrir el iPhone."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "No se añaden datos inventados; la información coincide con la fuente y la referencia."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Responde directamente a la pregunta indicando que no se puede cambiar y explica el motivo."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye los hechos clave: la batería no es reemplazable por el usuario y es necesario abrir el dispositivo."
+        }
+      ]
+    }
+  },
+  "ip-08": {
+    "answer": "El 5 de septiembre de 2007, Apple dejó de fabricar el modelo de 4 GB [1].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "¿Cuándo dejó Apple de fabricar el modelo de 4 GB?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "La fecha se respalda en el pasaje [1] que indica que el 5 de septiembre de 2007 Apple dejó de fabricar el modelo de 4 GB."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "La respuesta reproduce exactamente la información del referente sin añadir datos no presentes."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Proporciona la fecha completa solicitada, cubriendo totalmente la pregunta."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye el hecho clave del día, mes y año en que cesó la fabricación."
+        }
+      ]
+    }
+  },
+  "ip-09": {
+    "answer": "No, el iPhone no dispone de almacenamiento ampliado a través de una ranura para tarjeta de memoria o la tarjeta SIM; todos los datos se almacenan en la unidad flash interna [1].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "¿Se puede ampliar el espacio con una tarjeta microSD?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "La respuesta está respaldada por el pasaje que indica que el iPhone no tiene ranura para tarjeta de memoria y todo se guarda en la memoria flash interna."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "La información coincide exactamente con la respuesta de referencia y no contiene datos inventados."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Responde directamente a la pregunta indicando que no se puede ampliar el espacio y menciona que todo se almacena internamente."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye los hechos clave: ausencia de ranura microSD y uso de memoria flash interna."
+        }
+      ]
+    }
+  },
+  "ip-10": {
+    "answer": "El 21 de noviembre de 2008, en Alemania, la compañía telefónica T-Mobile anunció que vendería el teléfono abierto y sin un contrato con T-Mobile [1].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "¿Qué operadora alemana vendió el iPhone libre y sin contrato en 2008?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "La respuesta está directamente sustentada por el pasaje citado que indica que T‑Mobile anunció la venta del iPhone abierto y sin contrato el 21 de noviembre de 2008."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "No se añaden datos inventados; la información coincide exactamente con la fuente."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Responde completamente la pregunta indicando la operadora y el contexto temporal requerido."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye los hechos atómicos clave: operadora T‑Mobile, venta de iPhone libre y sin contrato, y la fecha de noviembre de 2008."
+        }
+      ]
+    }
+  },
+  "ip-11": {
+    "answer": "La función de \"cortar y pegar\" se incluyó con el lanzamiento del (entonces llamado) iPhone OS 3.0, que fue el 17 de junio de 2009 [10].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "¿Desde cuándo se puede copiar texto de un sitio y pegarlo en otro?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "La respuesta está respaldada por el pasaje que indica el lanzamiento del iPhone OS 3.0 el 17 de junio de 2009 con la función cortar y pegar."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "No se añaden datos inventados; la información coincide exactamente con la referencia y la fuente."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Responde completamente indicando versión y fecha, que son los únicos requerimientos de la pregunta."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye los hechos atómicos clave: iPhone OS 3.0, 17 de junio de 2009, incorporación de cortar y pegar."
+        }
+      ]
+    }
+  },
+  "ip-12": {
+    "answer": "El iPhone 7 llevaba el procesador A10 Fusion [1]. También se describe como el Chip A10 Fusion con arquitectura de 64 bits de doble núcleo y co-procesador de movimiento M10 [1].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "¿Qué procesador llevaba el iPhone 7?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "La respuesta está respaldada por el pasaje que indica que el iPhone 7 usa el chip A10 Fusion."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "No hay información inventada; coincide con la respuesta de referencia."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Responde exactamente la pregunta y añade detalles correctos sobre arquitectura y coprocesador."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye el hecho clave del procesador A10 Fusion (y datos adicionales correctos)."
+        }
+      ]
+    }
+  },
+  "ue-01": {
+    "answer": "El lema oficial de la Unión Europea es en español: Unida en la diversidad [1]. La versión en latín es In varietate concordia [1].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "¿Cuál es el lema de la Unión Europea?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "La respuesta se basa en el pasaje que indica el lema en español y su versión latina."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "No se añaden datos inventados; la información coincide con la fuente y la referencia."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Responde al preguntar el lema y menciona ambas versiones, cubriendo todo lo requerido."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye los dos hechos clave: \"Unida en la diversidad\" y \"In varietate concordia\"."
+        }
+      ]
+    }
+  },
+  "ue-02": {
+    "answer": "El poema en el que se basa la música oficial europea es la Oda a la Alegría (An die Freude en alemán), escrita por Friedrich von Schiller en 1785 [319].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "¿Quién escribió el poema en el que se basa la música oficial europea?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "La respuesta está respaldada por el pasaje que indica que la Oda a la Alegría fue escrita por Friedrich von Schiller en 1785."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "No se añaden datos inventados; la información coincide con la referencia y la fuente."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Responde completamente a la pregunta al indicar el autor del poema y mencionar el título del mismo."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye los hechos clave: autor (Friedrich von Schiller), título del poema (Oda a la Alegría) y año (1785)."
+        }
+      ]
+    }
+  },
+  "ue-03": {
+    "answer": "El Día de la Unión Europea o Día de Europa se celebra el 9 de mayo de cada año [1].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "¿Qué día se celebra el Día de Europa?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 4,
+          "comments": "La respuesta está respaldada por el pasaje que indica que el Día de Europa se celebra el 9 de mayo; sin embargo, no menciona el motivo de la celebración (Declaración Schuman) presente en la fuente."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "No hay información inventada; la fecha proporcionada coincide con la fuente y la referencia."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Responde directamente la pregunta indicando el día exacto; no se requieren detalles adicionales."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye el hecho clave del 9 de mayo, que es la información solicitada."
+        }
+      ]
+    }
+  },
+  "ue-04": {
+    "answer": "La Unión Europea recibió el Nobel de la Paz en 2012 [325].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "¿Qué galardón internacional por la paz ha recibido la Unión y en qué año?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "La respuesta está sustentada por el pasaje que indica que en 2012 la UE ganó el Nobel de la Paz y se incluye la referencia [325]."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "No se añaden datos inventados; la información coincide exactamente con la fuente."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Responde tanto el nombre del galardón como el año solicitado, cubriendo totalmente la pregunta."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye los dos hechos atómicos clave: Premio Nobel de la Paz y el año 2012."
+        }
+      ]
+    }
+  },
+  "ue-05": {
+    "answer": "La Agencia Europea de la Guardia de Fronteras y Costas, también conocida como Frontex, es el organismo encargado de apoyar la aplicación de las medidas de la Comisión Europea relacionadas con la gestión de las fronteras exteriores de la Unión [1].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "¿Qué organismo se encarga de vigilar las fronteras exteriores?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "La respuesta está sustentada por el pasaje que describe a Frontex como responsable de la gestión de las fronteras exteriores."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "No se introducen datos inventados; la información coincide con la fuente."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Responde al preguntar el organismo y brinda información adicional sin omitir nada relevante."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye el hecho esencial: el nombre de la Agencia Europea de la Guardia de Fronteras y Costas (Frontex)."
+        }
+      ]
+    }
+  },
+  "ue-06": {
+    "answer": "La salida del Reino Unido de la Unión Europea se hizo efectiva el 1 de febrero de 2020 [1].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "¿Cuándo se hizo efectiva la salida del Reino Unido?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "La respuesta se basa en el pasaje recuperado que indica explícitamente que la salida se hizo efectiva el 1 de febrero de 2020."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "No se añaden datos inventados; la información coincide exactamente con la fuente y la referencia."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "La pregunta sólo requiere la fecha y la respuesta la proporciona completa y sin información adicional innecesaria."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "El hecho atómico clave (fecha 1 de febrero de 2020) está presente y es correcto."
+        }
+      ]
+    }
+  },
+  "ue-07": {
+    "answer": "La Unión Europea tiene 24 lenguas oficiales [1][300].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "¿Cuántas lenguas oficiales tiene la UE?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "La respuesta se basa en el pasaje que indica que la UE tiene 24 lenguas oficiales."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "No se añaden datos falsos; la información coincide con la referencia."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Responde completamente a la pregunta proporcionando el número exacto de lenguas oficiales."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye el hecho clave de que son 24 lenguas oficiales."
+        }
+      ]
+    }
+  },
+  "ue-08": {
+    "answer": "Alemania, Francia, Italia, Países Bajos, Bélgica y Luxemburgo (conocidos como «Los seis») pusieron en común el carbón y el acero tras la guerra [24][25].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "¿Qué países pusieron en común el carbón y el acero tras la guerra?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "La respuesta está respaldada por los pasajes que enumeran a Alemania, Francia, Italia, Países Bajos, Bélgica y Luxemburgo como miembros fundadores de la CECA."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "No se introducen datos inventados; coincide con la respuesta de referencia."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Responde exactamente a la pregunta al mencionar todos los países solicitados; no se requieren datos adicionales."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye los hechos atómicos clave: los seis países fundadores de la comunidad del carbón y del acero."
+        }
+      ]
+    }
+  },
+  "ue-09": {
+    "answer": "El Tratado de la CECA expiró en 2002 [30]. Se extinguió tras finalizar su periodo de validez de 50 años, y su ámbito de actuación quedó englobado en el de la Comunidad Europea [30].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "¿Cuándo expiró el tratado de la CECA?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "La respuesta está respaldada por los pasajes recuperados que indican claramente que la CECA expiró en 2002."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "No se introducen datos inventados; la información coincide con la fuente citada."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Responde directamente a la pregunta indicando el año 2002 y añade contexto adicional sin omitir información relevante."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye el hecho esencial de que la CECA expiró en 2002, que es el nugget clave requerido."
+        }
+      ]
+    }
+  },
+  "ue-10": {
+    "answer": "La Unión Europea tiene siete altas instituciones [1].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "¿Cuántas instituciones principales tiene la Unión?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "La respuesta se apoya en los pasajes recuperados que enumeran las siete altas instituciones de la UE."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "No se introducen datos falsos; afirma correctamente que hay siete instituciones."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "La pregunta solo pide el número de instituciones, y la respuesta lo proporciona completamente."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye el hecho clave de que son siete instituciones, que es correcto."
+        }
+      ]
+    }
+  },
+  "ue-11": {
+    "answer": "El presidente de Francia, Emmanuel Macron y su gobierno, han utilizado especialmente el término «refundación» en relación con el proyecto de reforma institucional y constitucional de la Unión Europea [62].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "¿Qué dirigente promovió la idea de refundar la Unión?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "La respuesta se apoya en el pasaje que indica que el presidente francés Emmanuel Macron y su gobierno usaron el término \"refundación\" del proyecto de la Unión."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "No hay información inventada; la respuesta refleja fielmente lo indicado en la fuente."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Responde directamente quién promovió la idea (Emmanuel Macron) y añade información complementaria sin omitir datos relevantes."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye el hecho clave de que Emmanuel Macron es el dirigente que impulsó la refundación de la Unión."
+        }
+      ]
+    }
+  },
+  "ue-12": {
+    "answer": "El 27 de mayo de 2020, Ursula von der Leyen presentó el programa Next Generation EU [1].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "¿Qué plan de recuperación presentó Ursula von der Leyen en mayo de 2020?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "El nombre del plan está presente en los pasajes recuperados, que indican que el 27 de mayo de 2020 se presentó el programa Next Generation EU."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "La respuesta no introduce información no respaldada y coincide con la respuesta de referencia."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Responde directamente indicando el plan de recuperación solicitado; no omite información relevante."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye los hechos esenciales: nombre del plan (Next Generation EU) y la fecha de presentación."
+        }
+      ]
+    }
+  },
+  "ue-13": {
+    "answer": "Bruselas es la capital de facto de la Unión Europea.",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "¿La Unión Europea tiene una ciudad oficial como sede principal?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 4,
+          "comments": "La respuesta menciona que Bruselas es la capital de facto, lo cual está respaldado por los pasajes citados, pero no incluye la información de que los tratados no nombran una ciudad oficial."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 4,
+          "comments": "La afirmación es veraz y no introduce datos falsos, aunque omite la precisión de que no existe una capital oficial según los tratados."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 2,
+          "comments": "No aborda el hecho de que los tratados no designan una sede oficial; solo menciona el carácter de facto de Bruselas, por lo que la respuesta está incompleta respecto a la pregunta."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 2,
+          "comments": "Incluye el dato de que Bruselas es de facto la capital, pero falta el hecho clave de que no hay una ciudad oficial designada por los tratados."
+        }
+      ]
+    }
+  },
+  "py-01": {
+    "answer": "El lenguaje Python recibe su nombre del programa de televisión de la BBC «Monty Python’s Flying Circus» [4]. No tiene nada que ver con reptiles [4].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "¿De dónde viene el nombre del lenguaje?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "La respuesta se apoya en el pasaje [4] que indica explícitamente que el nombre proviene del programa de TV de la BBC \"Monty Python’s Flying Circus\" y niega relación con reptiles."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "La respuesta reproduce fielmente la información del pasaje y del referente, sin añadir contenido inventado."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Cubre todo lo solicitado: origen del nombre y aclara la confusión con la serpiente."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye los hechos clave: origen del nombre (Monty Python’s Flying Circus) y la aclaración de que no proviene de una serpiente."
+        }
+      ]
+    }
+  },
+  "py-02": {
+    "answer": "Para crear un entorno virtual llamado tutorial-env, el comando es:\n\npython -m venv tutorial-env [1]",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "¿Qué comando crea un entorno virtual llamado tutorial‑env?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "El comando está presente en el pasaje recuperado [1] que muestra exactamente \"python -m venv tutorial‑env\"."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "La respuesta reproduce fielmente la información sin añadir datos inventados."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Responde completamente a la pregunta al proporcionar el único comando requerido."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye el hecho clave del comando correcto sin omisiones ni errores."
+        }
+      ]
+    }
+  },
+  "py-03": {
+    "answer": "Para conseguir que un fichero se pueda ejecutar directamente y también importar desde otro, debes añadir un bloque de código al final del módulo que compruebe el valor de la variable global __name__ [1].\n\nEl código sería el siguiente:\nif __name__ == \"__main__\":\n    import sys\n    fib(int(sys.argv[1])) [1]\n\nDe esta forma, el código que analiza la línea de órdenes solo se ejecuta si el módulo es ejecutado como archivo principal, haciendo que el archivo sea utilizable tanto como script, como módulo importable [1].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "¿Cómo consigo que un fichero se pueda ejecutar directamente y también importar desde otro?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "La respuesta se basa en el pasaje citado que explica el uso del bloque if __name__ == \"__main__\" para ejecutar el módulo como script y permite su importación."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "No se introducen hechos inventados; el ejemplo con sys y fib corresponde al contenido del documento fuente."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 4,
+          "comments": "Se cubre la pieza esencial del bloque __main__, aunque podría mencionarse brevemente la necesidad de permisos de ejecución o shebang para la ejecución directa."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye los hechos clave: añadir el bloque if __name__ == \"__main__\", ejecutar código solo en modo script y permitir la importación del módulo."
+        }
+      ]
+    }
+  },
+  "py-04": {
+    "answer": "El else que va después de un bucle for se ejecuta después de que el bucle termina su iteración final, es decir, si no ocurrió un break [1].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "¿En qué momento se ejecuta el else que va después de un for?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "La respuesta se apoya en el pasaje [1] que explica que el else se ejecuta solo si el bucle termina sin un break."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "No hay información inventada; la respuesta refleja fielmente el contenido de la referencia y la fuente."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Responde exactamente al momento de ejecución solicitado, indicando que ocurre al final del bucle siempre que no haya un break."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye el hecho clave de que el else se ejecuta tras la última iteración del for si no se interrumpe con break."
+        }
+      ]
+    }
+  },
+  "py-05": {
+    "answer": "Conviene abrir los ficheros dentro de un bloque with porque tiene la ventaja de que el archivo es cerrado apropiadamente luego de que el bloque termina, incluso si se generó una excepción [1]. También es mucho más corto que escribir los equivalentes bloques try-finally [1]. La declaración with permite que los objetos como archivos sean usados de una forma que asegure que siempre se los libera rápido y en forma correcta [3]. Una vez que la declaración se ejecuta, el fichero siempre se cierra, incluso si aparece algún error durante el procesado de las líneas [3].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "¿Por qué conviene abrir los ficheros dentro de un bloque with?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "Todas las afirmaciones (cierre automático, manejo de excepciones, sintaxis más corta) están respaldadas por los pasajes [1] y [3]."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "No se introducen hechos inventados; la respuesta se mantiene fiel a la información de las fuentes."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Responde completamente la pregunta, indicando el cierre garantizado y la ventaja de código más conciso, cubriendo todo lo esencial del porqué."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye los hechos clave: el archivo se cierra siempre al salir del bloque y el bloque with simplifica el código."
+        }
+      ]
+    }
+  },
+  "py-06": {
+    "answer": "Cuando una clase define un método especial llamado __init__(), la instanciación de la clase automáticamente invoca a __init__() para la instancia recién creada, inicializando así una instancia nueva [1].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "¿Qué método especial inicializa una instancia nueva de una clase?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "El texto está respaldado por el pasaje [1] que explica que __init__() se invoca al crear una instancia."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "No se añaden datos inventados; la información coincide con la fuente."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Responde directamente nombrando __init__() y describe su función, cubriendo todo lo solicitado."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye el hecho clave de que el método especial es __init__()."
+        }
+      ]
+    }
+  },
+  "py-07": {
+    "answer": "Para incluir el valor de una variable dentro de un texto, puedes utilizar las siguientes técnicas:\n\n-   Literales de cadena formateados (f-strings): Prefija la cadena con f o F y escribe la expresión de Python entre llaves ({expresion}). Esto permite incluir el valor de las expresiones de Python directamente dentro de la cadena [4].\n    -   Ejemplo: year = 2016; event = 'Referendum'; f'Results of the {year} {event}' resultará en 'Results of the 2016 Referendum' [4].\n-   El método str.format(): Utiliza llaves ({}) para marcar dónde se sustituirá una variable y proporciona la información a formatear como argumentos del método format() [4].\n    -   Ejemplo: '{:-9} YES votes {:2.2%}'.format(yes_votes, percentage) [4].\n-   Concatenación con el operador +: Si quieres concatenar variables o una variable y un literal, usa el operador + [3].\n    -   Ejemplo: prefix = 'Py'; prefix + 'thon' resultará en 'Python' [3].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "¿Cómo meto el valor de una variable dentro de un texto?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "La respuesta se basa en los pasajes citados ([4] para f‑strings y str.format, [3] para concatenación), por lo que está bien fundamentada en la evidencia proporcionada."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "No hay información fabricada; todas las técnicas descritas son correctas y están presentes en la documentación citada."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 4,
+          "comments": "Responde adecuadamente a la pregunta principal (uso de f‑strings) y añade otras técnicas útiles, aunque el enunciado original solo requería la forma más directa."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye los hechos clave: uso de f‑strings con prefijo f y llaves, uso de str.format y concatenación con '+', todos expresados correctamente."
+        }
+      ]
+    }
+  },
+  "py-08": {
+    "answer": "El módulo statistics calcula propiedades de estadística básica (la media, mediana, varianza, etc) de datos numéricos [1].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "¿Qué parte de la librería estándar calcula la media y la mediana de unos números?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "La respuesta se basa en el pasaje [1] que indica que el módulo statistics calcula la media y la mediana."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "No hay información inventada; el contenido coincide con la fuente."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Responde directamente indicando el módulo adecuado; cubre lo que se pregunta."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye los hechos clave: módulo statistics y que provee funciones de media y mediana."
+        }
+      ]
+    }
+  },
+  "py-09": {
+    "answer": "El módulo smtplib sirve para enviar mensajes de correo electrónico [2].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "¿Qué módulo de la librería estándar sirve para enviar un email?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "El texto cita el pasaje [2] que muestra el uso de `import smtplib` y un ejemplo de envío, respaldando la afirmación."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "La respuesta se limita a indicar `smtplib`, sin añadir información no presente en la referencia."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Responde directamente a la pregunta indicando el módulo necesario; no se requieren detalles adicionales."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye el hecho clave de que el módulo es `smtplib`, que es la información solicitada."
+        }
+      ]
+    }
+  },
+  "py-10": {
+    "answer": "Para instalar la versión 2.6.0 del paquete requests, puedes usar el siguiente comando:\n\npython -m pip install requests==2.6.0 [1]",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "¿Cómo instalo la versión 2.6.0 de requests?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "El comando proporcionado está directamente respaldado por los pasajes recuperados que muestran `python -m pip install requests==2.6.0`."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "La respuesta no contiene información inventada; reproduce fielmente el comando necesario."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Responde exactamente a la pregunta indicando el comando completo para instalar la versión 2.6.0, sin omitir pasos esenciales."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye el hecho clave de usar `pip install` con la especificación de versión `==2.6.0`, que es la información esencial requerida."
+        }
+      ]
+    }
+  },
+  "py-11": {
+    "answer": "Puedes guardar la lista de dependencias de tu proyecto usando el comando python -m pip freeze [6].\nEste comando retorna una lista de paquetes instalados en el formato requerido por python -m pip install [6].\nUna convención común es poner esta lista en un archivo llamado requirements.txt [6].\n\nPara hacerlo, puedes usar el siguiente comando:\npython -m pip freeze > requirements.txt [6]\n\nEl archivo requirements.txt puede ser agregado al controlador de versiones y distribuido como parte de la aplicación [6].\nOtros usuarios pueden instalar todos los paquetes necesarios usando el comando:\npython -m pip install -r requirements.txt [6]",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "¿Cómo guardo la lista de dependencias de mi proyecto para que otros la instalen?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "El contenido se basa en el pasaje [6] que describe pip freeze y el archivo requirements.txt, por lo que está bien fundamentado."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "No hay información inventada; las instrucciones coinciden con la fuente y con la respuesta de referencia."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Proporciona los comandos esenciales y añade contexto útil (añadir al control de versiones), cubriendo todo lo necesario."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye los hechos clave: usar pip freeze > requirements.txt y luego pip install -r requirements.txt."
+        }
+      ]
+    }
+  },
+  "py-12": {
+    "answer": "La excepción que salta al dividir entre cero es ZeroDivisionError [1].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "¿Qué excepción salta al dividir entre cero?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "El mensaje cita el pasaje que muestra ZeroDivisionError al dividir por cero."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "Responde exactamente con ZeroDivisionError, sin información extra."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Responde la única información solicitada por la pregunta."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye el hecho clave de que la excepción es ZeroDivisionError."
+        }
+      ]
+    }
+  },
+  "py-13": {
+    "answer": "Puedes provocar un error a propósito en tu propio código utilizando la sentencia `raise` [1].\n\nPor ejemplo:\n- Para lanzar un `NameError` con un mensaje específico, puedes escribir: `raise NameError('HiThere')` [1].\n- Si deseas indicar que una excepción es consecuencia directa de otra, la sentencia `raise` permite una cláusula opcional `from`, como en: `raise RuntimeError from exc` [1].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "¿Cómo provoco a propósito un error en mi propio código?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "La respuesta está respaldada por los pasajes citados, que describen la sentencia raise y ejemplos de su uso."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "No se introducen hechos inventados; la información coincide con la referencia y las fuentes."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Se explica claramente que se usa raise para lanzar excepciones y se dan ejemplos representativos, cubriendo lo esencial de la pregunta."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye los hechos clave: usar raise, especificar el tipo de excepción y la cláusula opcional from."
+        }
+      ]
+    }
+  },
+  "ld-01": {
+    "answer": "Un menor puede consentir el tratamiento de sus datos personales a partir de los catorce años [1][2].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "¿A partir de qué edad puede un menor consentir el tratamiento de sus datos?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "La respuesta se apoya en los pasajes citados que indican explícitamente que la edad mínima es catorce años."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "No se añaden datos inventados; la información coincide exactamente con la respuesta de referencia."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Responde directamente a la única cuestión planteada, indicando la edad requerida sin omisiones."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye el hecho esencial de que el menor puede consentir a los catorce años, que es el núcleo de la respuesta."
+        }
+      ]
+    }
+  },
+  "ld-02": {
+    "answer": "Los datos obtenidos a través de sistemas de cámaras o videocámaras serán suprimidos en el plazo máximo de un mes desde su captación [2]. Sin embargo, si los datos deben ser conservados para acreditar la comisión de actos que atenten contra la integridad de personas, bienes o instalaciones, las imágenes deberán ser conservadas [2].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "¿Cuánto tiempo puede guardar una cámara de seguridad las grabaciones?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "El enunciado está respaldado por el artículo 22.3 de la Ley Orgánica 3/2018, que indica un plazo máximo de un mes y la excepción para conservación de pruebas."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "No se introducen datos inventados; la respuesta reproduce fielmente la información de la normativa citada."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Cubre tanto el plazo general de un mes como la excepción para conservar datos que sirvan como prueba, respondiendo completamente a la pregunta."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye los dos hechos atómicos clave: plazo máximo de un mes y la posible conservación para acreditar actos contra personas, bienes o instalaciones."
+        }
+      ]
+    }
+  },
+  "ld-03": {
+    "answer": "Las infracciones consideradas muy graves prescribirán a los tres años [4].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "¿En cuánto tiempo prescriben las infracciones muy graves?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "La respuesta está respaldada por el artículo 72 de la Ley Orgánica 3/2018, que indica que las infracciones muy graves prescriben a los tres años."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "La respuesta reproduce fielmente la información del texto de referencia sin agregar datos inventados."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Responde exactamente a la pregunta indicando el plazo de tres años, sin omitir información relevante."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye el hecho clave de que el plazo de prescripción de las infracciones muy graves es de tres años."
+        }
+      ]
+    }
+  },
+  "ld-04": {
+    "answer": "No, su empresa no puede obligarle a contestar correos durante las vacaciones. Los trabajadores y empleados públicos tienen derecho a la desconexión digital para garantizar, fuera del tiempo de trabajo legal o convencionalmente establecido, el respeto de su tiempo de descanso, permisos y vacaciones, así como de su intimidad personal y familiar [1].\n\nAdemás, el empleador, previa audiencia de los representantes de los trabajadores, debe elaborar una política interna que defina las modalidades de ejercicio del derecho a la desconexión [1]. El texto refundido de la Ley del Estatuto de los Trabajadores también establece que los trabajadores tienen derecho a la desconexión [5].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "¿Puede mi empresa obligarme a contestar correos durante las vacaciones?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "La respuesta está respaldada por el artículo 88 y el artículo 20 bis citados en los pasajes [1] y [5] que establecen el derecho a la desconexión digital, incluso en vacaciones."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "No se introducen afirmaciones falsas; la información coincide con las fuentes y la respuesta de referencia."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Responde claramente que no puede obligar y menciona el derecho a desconexión, cubriendo lo esencial de la pregunta."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye los hechos clave: derecho a desconexión digital y prohibición de obligación de contestar correos en vacaciones."
+        }
+      ]
+    }
+  },
+  "ld-05": {
+    "answer": "Las personas vinculadas al fallecido por razones familiares o de hecho, así como sus herederos, podrán dirigirse al responsable o encargado del tratamiento para solicitar el acceso a los datos personales del fallecido y, en su caso, su rectificación o supresión [2][5]. También podrán dirigirse a los prestadores de servicios de la sociedad de la información para acceder a dichos contenidos e impartir instrucciones sobre su utilización, destino o supresión [3].\n\nComo excepción, estas personas no podrán acceder a los datos o contenidos del causante, ni solicitar su rectificación, modificación o supresión, si la persona fallecida lo hubiese prohibido expresamente o si así lo establece una ley [2][3]. Sin embargo, esta prohibición no afectará al derecho de los herederos a acceder a los datos de carácter patrimonial del causante [2].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "¿Quién puede pedir los datos personales de alguien que ha muerto?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "Todas las afirmaciones están respaldadas por los artículos citados (artículo 3 de la LOPDGDD y el artículo 96 sobre testamento digital), incluyendo quiénes pueden solicitar acceso y la excepción si el fallecido lo prohibió."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "El contenido coincide con las fuentes y no introduce información inventada ni distorsiona lo indicado en los textos legales."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Responde de forma completa al indicar a quiénes les corresponde solicitar los datos (familiares, hechos y herederos), las excepciones y la posibilidad de dirigirse también a prestadores de servicios digitales."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye todos los hechos atómicos relevantes: sujetos habilitados, derechos de acceso/rectificación/supresión, excepción por prohibición del fallecido y preservación del derecho a datos patrimoniales."
+        }
+      ]
+    }
+  },
+  "ld-06": {
+    "answer": "Sí, su empleador podrá acceder a los contenidos derivados del uso de medios digitales que le haya facilitado. Esto se hará a los solos efectos de controlar el cumplimiento de las obligaciones laborales o estatutarias y de garantizar la integridad de dichos dispositivos [3].\n\nLos empleadores deben establecer criterios de utilización de los dispositivos digitales, respetando los estándares mínimos de protección de la intimidad de los trabajadores de acuerdo con los usos sociales y los derechos reconocidos. En la elaboración de estos criterios deben participar los representantes de los trabajadores [3].\n\nSi el empleador ha admitido el uso de los dispositivos con fines privados, el acceso a su contenido requerirá que se especifiquen de modo preciso los usos autorizados y se establezcan garantías para preservar la intimidad de los trabajadores, como la determinación de los períodos en que los dispositivos podrán utilizarse para fines privados. Los trabajadores deberán ser informados de estos criterios de utilización [1].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "¿Puede mi jefe mirar lo que hago en el ordenador del trabajo?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "El contenido está respaldado por los artículos citados (87, 89/88) y coincide con la normativa presentada."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "No se introducen datos inventados; la respuesta refleja fielmente la información de las fuentes."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Aborda la posibilidad de acceso, los fines permitidos (cumplimiento e integridad) y las salvaguardas de intimidad y criterio de uso."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye todos los hechos clave: autorización para control, limitaciones, criterios de uso y derecho a la intimidad."
+        }
+      ]
+    }
+  },
+  "ld-07": {
+    "answer": "Sí, toda persona tiene derecho a que los motores de búsqueda en Internet eliminen de las listas de resultados que se obtuvieran tras una búsqueda efectuada a partir de su nombre los enlaces publicados que contengan información relativa a esa persona cuando fuesen inadecuados, inexactos, no pertinentes, no actualizados o excesivos o hubieren devenido como tales por el transcurso del tiempo, teniendo en cuenta los fines para los que se recogieron o trataron, el tiempo transcurrido y la naturaleza e interés público de la información [1].\n\nTambién deberá procederse de este modo cuando las circunstancias personales que invoque el afectado evidencien la prevalencia de sus derechos sobre el mantenimiento de los enlaces por el servicio de búsqueda en Internet [1]. Este derecho subsistirá aun cuando fuera lícita la conservación de la información publicada en el sitio web al que se dirigiera el enlace y no se procediese por la misma a su borrado previo o simultáneo [1].\n\nSin embargo, el ejercicio de este derecho no impedirá el acceso a la información publicada en el sitio web a través de la utilización de otros criterios de búsqueda distintos del nombre de quien ejerciera el derecho [1].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "¿Puedo pedir que un buscador deje de mostrar enlaces sobre mí cuando alguien busca mi nombre?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "El texto está sustentado en el artículo 93 de la Ley Orgánica 3/2018 citado como [1] y reproduce fielmente los requisitos del derecho al olvido."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "No se observan afirmaciones inventadas; la respuesta se limita a la información de la normativa citada."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Cubre todos los aspectos solicitados: posibilidad de solicitar la eliminación, condiciones de adecuación de la información y la excepción de búsqueda con otros criterios."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye los hechos clave: derecho al olvido, criterios de inadecuación, persistencia del derecho aunque la información sea lícita, y disponibilidad mediante otros criterios de búsqueda."
+        }
+      ]
+    }
+  },
+  "ld-08": {
+    "answer": "En relación con las redes sociales y cuentas de internet de una persona fallecida, la Ley Orgánica 3-2018 de Protección de Datos establece el derecho al testamento digital y regula el acceso y gestión de sus datos [2][5].\n\nEl acceso a contenidos gestionados por prestadores de servicios de la sociedad de la información sobre personas fallecidas se rige por las siguientes reglas:\n- Las personas vinculadas al fallecido por razones familiares o de hecho, así como sus herederos, podrán dirigirse a los prestadores de servicios de la sociedad de la información al objeto de acceder a dichos contenidos e impartirles las instrucciones que estimen oportunas sobre su utilización, destino o supresión [2].\n- El albacea testamentario, así como aquella persona o institución a la que el fallecido hubiese designado expresamente para ello, también podrá solicitar, con arreglo a las instrucciones recibidas, el acceso a los contenidos con vistas a dar cumplimiento a tales instrucciones [2].\n- En caso de personas fallecidas menores de edad, estas facultades podrán ejercerse también por sus representantes legales o, en el marco de sus competencias, por el Ministerio Fiscal, que podrá actuar de oficio o a instancia de cualquier persona física o jurídica interesada [2].\n- En caso de fallecimiento de personas con discapacidad, estas facultades podrán ejercerse también por quienes hubiesen sido designados para el ejercicio de funciones de apoyo si tales facultades se entendieran comprendidas en las medidas de apoyo prestadas por el designado [2].\n\nLas personas mencionadas podrán decidir acerca del mantenimiento o eliminación de los perfiles personales de personas fallecidas en redes sociales o servicios equivalentes, a menos que el fallecido hubiera decidido acerca de esta circunstancia, en cuyo caso se estará a sus instrucciones [2]. El responsable del servicio al que se le comunique la solicitud de eliminación del perfil, deberá proceder sin dilación a la misma [2]. Los prestadores podrán conservar, sin difundirla a través de Internet, copia de los contenidos cuando dicha conservación sea necesaria para el cumplimiento de una obligación legal [2].\n\nComo excepción, las personas mencionadas no podrán acceder a los contenidos del causante, ni solicitar su modificación o eliminación, cuando la persona fallecida lo hubiese prohibido expresamente o así lo establezca una ley [2][4]. Dicha prohibición no afectará al derecho de los herederos a acceder a los contenidos que pudiesen formar parte del caudal relicto o a los datos de carácter patrimonial del causante [2][4].\n\nMediante real decreto se establecerán los requisitos y condiciones para acreditar la validez y vigencia de los mandatos e instrucciones y, en su caso, el registro de los mismos [2]. Lo establecido en este artículo en relación con las personas fallecidas en las comunidades autónomas con derecho civil, foral o especial, propio se regirá por lo establecido por estas dentro de su ámbito de aplicación [2].\n\nAunque la ley orgánica no es directamente aplicable a los tratamientos de datos de personas fallecidas, el artículo 3 regula estas situaciones, permitiendo a las personas vinculadas o herederos solicitar el acceso, rectificación o supresión de los datos personales del fallecido [4][5].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "¿Qué pasa con las redes sociales y cuentas en internet de una persona fallecida?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 4,
+          "comments": "La mayor parte del contenido está sustentado en los artículos 96, 3 y otros fragmentos citados; sin embargo, algunos detalles aparecen sin referencia explícita directa, por lo que no es perfecta la cobertura de fuentes."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "No se detectan afirmaciones falsas o inventadas; la información coincide con lo que disponen los pasajes proporcionados."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "El texto cubre el testamento digital, derechos de familiares, herederos, albacea, menores, discapacitados, excepciones y obligaciones de los prestadores, respondiendo plenamente a la pregunta."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye todos los hechos clave: derecho al testamento digital, acceso, rectificación, supresión, instrucciones del fallecido, excepciones, conservación de copias y normativa de real decreto."
+        }
+      ]
+    }
+  },
+  "ld-09": {
+    "answer": "Las infracciones leves prescribirán al año [1].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "¿En cuánto tiempo prescriben las infracciones leves?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "La respuesta se apoya en el Artículo 74 que indica que las infracciones leves prescriben al año y cita la fuente [1]."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "No se añaden datos inventados; la información coincide con la referencia y los pasajes recuperados."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Responde exactamente lo que se pregunta, indicando el plazo de un año sin omitir información relevante."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye el hecho clave de que el plazo de prescripción es de un año."
+        }
+      ]
+    }
+  },
+  "ld-10": {
+    "answer": "Los datos pueden mantenerse en el sistema un límite máximo de cinco años desde la fecha de vencimiento de la obligación dineraria, financiera o de crédito [1].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "¿Cuánto tiempo como máximo puede estar alguien en un fichero de morosos?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "La afirmación de que el plazo máximo es de cinco años está directamente sustentada por el pasaje [1] que menciona \"límite máximo de cinco años desde la fecha de vencimiento de la obligación dineraria, financiera o de crédito\"."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "El contenido no introduce información inventada; reproduce fielmente el dato extraído de la fuente."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 3,
+          "comments": "Omite la condición adicional de que los datos solo pueden mantenerse mientras persista el impago, la cual está presente en la referencia y en la fuente, por lo que la respuesta no cubre totalmente el requisito."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 4,
+          "comments": "Incluye el hecho clave de los cinco años, pero no incluye el nugget adicional relativo a la permanencia solo durante el periodo de impago."
+        }
+      ]
+    }
+  },
+  "ld-11": {
+    "answer": "El artículo que regula el derecho a la desconexión digital en el ámbito laboral es el Artículo 88 [3][4][7].",
+    "judge": "openai/gpt-oss-120b",
+    "evaluation": {
+      "question": "¿Qué artículo regula el derecho a la desconexión digital?",
+      "criteria": [
+        {
+          "criterion": "Grounding",
+          "score": 5,
+          "comments": "La respuesta está respaldada por los pasajes [3] y [4] que citan explícitamente el Artículo 88 sobre el derecho a la desconexión digital; la referencia a [7] no es necesaria pero no afecta la validez."
+        },
+        {
+          "criterion": "Faithfulness",
+          "score": 5,
+          "comments": "La información proporcionada coincide exactamente con la respuesta de referencia y no introduce contenido ficticio."
+        },
+        {
+          "criterion": "Completeness",
+          "score": 5,
+          "comments": "Responde de manera directa y completa a la pregunta indicando el artículo requerido."
+        },
+        {
+          "criterion": "Nuggets",
+          "score": 5,
+          "comments": "Incluye el hecho clave de que el artículo regulador es el 88, sin omitir ni añadir datos adicionales."
+        }
+      ]
+    }
+  }
+}

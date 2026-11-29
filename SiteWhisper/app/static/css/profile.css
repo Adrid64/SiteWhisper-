@@ -1,0 +1,17 @@
+/* 
+   Página: Perfil
+ */
+.profile-container {
+    max-width: 56.25rem;
+}
+
+/* Foto de perfil, o su inicial si no hay foto */
+.profile-avatar {
+    width: 7.5rem;
+    height: 7.5rem;
+    object-fit: cover;
+}
+
+.profile-avatar-text {
+    font-size: 3rem;
+}
