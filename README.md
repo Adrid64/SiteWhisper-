@@ -2,7 +2,54 @@
 
 Chatbot que responde preguntas sobre una web o un documento usando solo su contenido. Rastrea el sitio, divide el texto en fragmentos y, para cada pregunta, recupera los más relevantes y pide al modelo que responda citando de dónde sale cada dato.
 
-Trabajo Fin de Grado de la Escuela de Ingeniería Informática de la Universidad de Oviedo.
+Trabajo Fin de Grado de la Escuela de Ingeniería Informática de la Universidad de Oviedo (calificación: **9/10**).
+
+📄 **Memoria del TFG:** [MemoriaTFG_signed.pdf](./MemoriaTFG_signed.pdf)
+
+## Cómo funciona (Flujos principales)
+
+### 1. Ingesta y rastreo asíncrono
+
+Cuando el usuario introduce una URL (con profundidad y límite de páginas configurables) o sube un documento (`.pdf`, `.txt`, `.md`), la plataforma valida la seguridad de la petición, extrae el contenido, lo divide en fragmentos solapados (`150` palabras, `30` de solapamiento) y lo indexa en `ChromaDB` y `SQLite`:
+
+```mermaid
+flowchart LR
+    A["URL o Documento (PDF/TXT/MD)"] --> B["Validación SSRF + robots.txt (Protego)"]
+    B --> C["Extracción: Crawl4AI (Chromium) / PyMuPDF4LLM"]
+    C --> D["Chunking (150 palabras · 30 solapamiento)"]
+    D --> E["Embeddings (multilingual-e5-small)"]
+    E --> F["ChromaDB (Vectores) + SQLite (Metadatos)"]
+```
+
+### 2. Flujo RAG híbrido y generación con citas
+
+Para cada pregunta, SiteWhisper combina búsqueda semántica y léxica en paralelo, fusiona ambos rankings con *Reciprocal Rank Fusion* (`k = 60`), agrupa y numera las fuentes por URL eliminando notas al pie originales, y transmite la respuesta en *streaming* con citas verificables `[1]`, `[2]`:
+
+```mermaid
+flowchart LR
+    Q["Pregunta + Historial (10 turnos)"] --> V["Búsqueda Vectorial (ChromaDB · Top-20)"]
+    Q --> K["Búsqueda Léxica (BM25 · Top-20)"]
+    V --> RRF["Reciprocal Rank Fusion (k = 60 · Top-20)"]
+    K --> RRF
+    RRF --> S["Numeración de fuentes por URL [1] [2]"]
+    S --> LLM["Streaming LLM (Gemini / Groq) con citas en línea"]
+```
+
+### 3. Arquitectura en capas y seguridad
+
+El backend sigue una arquitectura en capas sobre **FastAPI** (`Controllers → Services → Repositories → SQLite / ChromaDB`) con inyección de dependencias, cifrado **Fernet** para las claves de API propias de cada usuario, sesiones firmadas, panel de administración de bases de datos y limpieza automática de sesiones anónimas a las **24 horas**.
+
+## Resultados de evaluación
+
+Evaluado sobre un banco propio de **61 preguntas** (27 exactas y 34 conceptuales) sobre 5 fuentes reales (`SiteWhisper/scripts/benchmark`):
+
+| Configuración | Recall@5 | Recall@20 | MRR | Latencia mediana |
+|---|---|---|---|---|
+| **Híbrida (multilingual-e5-small + BM25 + RRF)** | **82 %** | **95 %** | **0,60** | **22 ms** |
+| Vectorial (`multilingual-e5-small`) | 75 % | 90 % | 0,53 | 18 ms |
+| Léxica (`BM25`) | 69 % | 93 % | 0,49 | 2 ms |
+
+En la evaluación de respuestas con un LLM como juez (`gemini-2.5-flash` evaluado por `openai/gpt-oss-120b`), obtuvo **4,95/5 en Grounding**, **4,98/5 en Faithfulness** (100 % con puntuación ≥ 4) y **4,85/5 en Completeness**.
 
 ## Funcionalidades
 
