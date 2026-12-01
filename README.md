@@ -18,12 +18,6 @@ Trabajo Fin de Grado de la Escuela de Ingeniería Informática de la Universidad
 
 FastAPI, Jinja2 y Bootstrap · LangChain · ChromaDB · SQLite · Crawl4AI · sentence-transformers · Docker
 
-## Probar la aplicación
-
-La aplicación está desplegada en <https://sitewhisper.spaincentral.cloudapp.azure.com>, así que se puede probar desde el navegador, sin instalar Docker ni crear el fichero `.env`. El servidor se mantiene hasta la presentación del proyecto.
-
-Para ejecutarla en un equipo propio, sigue los pasos de [Puesta en marcha](#puesta-en-marcha).
-
 ## Requisitos
 
 - Docker con Docker Compose.
