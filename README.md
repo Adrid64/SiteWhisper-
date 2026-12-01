@@ -13,12 +13,12 @@ Trabajo Fin de Grado de la Escuela de Ingeniería Informática de la Universidad
 Cuando el usuario introduce una URL (con profundidad y límite de páginas configurables) o sube un documento (`.pdf`, `.txt`, `.md`), la plataforma valida la seguridad de la petición, extrae el contenido, lo divide en fragmentos solapados (`150` palabras, `30` de solapamiento) y lo indexa en `ChromaDB` y `SQLite`:
 
 ```mermaid
-flowchart LR
-    A["URL o Documento (PDF/TXT/MD)"] --> B["Validación SSRF + robots.txt (Protego)"]
-    B --> C["Extracción: Crawl4AI (Chromium) / PyMuPDF4LLM"]
-    C --> D["Chunking (150 palabras · 30 solapamiento)"]
-    D --> E["Embeddings (multilingual-e5-small)"]
-    E --> F["ChromaDB (Vectores) + SQLite (Metadatos)"]
+flowchart TD
+    A["1. Entrada: URL o Documento (PDF, TXT, MD)"] --> B["2. Validación SSRF + robots.txt (Protego)"]
+    B --> C["3. Extracción: Crawl4AI (Chromium) / PyMuPDF4LLM"]
+    C --> D["4. Chunking: 150 palabras · 30 de solapamiento"]
+    D --> E["5. Embeddings: multilingual-e5-small"]
+    E --> F["6. Almacenamiento: ChromaDB (Vectores) + SQLite (Metadatos)"]
 ```
 
 ### 2. Flujo RAG híbrido y generación con citas
@@ -26,13 +26,13 @@ flowchart LR
 Para cada pregunta, SiteWhisper combina búsqueda semántica y léxica en paralelo, fusiona ambos rankings con *Reciprocal Rank Fusion* (`k = 60`), agrupa y numera las fuentes por URL eliminando notas al pie originales, y transmite la respuesta en *streaming* con citas verificables `[1]`, `[2]`:
 
 ```mermaid
-flowchart LR
-    Q["Pregunta + Historial (10 turnos)"] --> V["Búsqueda Vectorial (ChromaDB · Top-20)"]
-    Q --> K["Búsqueda Léxica (BM25 · Top-20)"]
-    V --> RRF["Reciprocal Rank Fusion (k = 60 · Top-20)"]
+flowchart TD
+    Q["1. Pregunta del usuario + Historial (10 turnos)"] --> V["2a. Búsqueda Vectorial (ChromaDB · Top-20)"]
+    Q --> K["2b. Búsqueda Léxica (BM25 · Top-20)"]
+    V --> RRF["3. Reciprocal Rank Fusion (k = 60 · Top-20)"]
     K --> RRF
-    RRF --> S["Numeración de fuentes por URL [1] [2]"]
-    S --> LLM["Streaming LLM (Gemini / Groq) con citas en línea"]
+    RRF --> S["4. Numeración de fuentes por URL [1] [2]"]
+    S --> LLM["5. Streaming LLM (Gemini / Groq) con citas en línea"]
 ```
 
 ### 3. Arquitectura en capas y seguridad
